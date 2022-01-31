@@ -1,6 +1,6 @@
 # How to update the Guidelines for authors?
 
-You can bring changes to the Guidelines for authors **on live** by committing your change in the dedicated notebook.
+You can bring changes to the [Guidelines for authors](https://journalofdigitalhistory.org/en/guidelines) **on live** by committing your change in the dedicated notebook.
 
 The .ipynb file for the guidelines is available at the following address: [AuthorGuideline.ipynb](https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/AuthorGuideline.ipynb).
 
