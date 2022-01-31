@@ -9,6 +9,9 @@ The .ipynb file for the guidelines is available at the following address: [Autho
 
 >Note also if you want to work on the guidelines without immediately publishing it, don't work on master and create a branch. 
 
+# How to update the template used by the authors?
 
+The .ipynb file for the template used by the authors is available at the following address: [author_guideline_template.ipynb](https://github.com/C2DH/template_repo_JDH/blob/main/author_guideline_template.ipynb).
 
+This template path is referenced in the guidelines and belongs to a [template repository](https://github.com/C2DH/template_repo_JDH) used by the authors.
 
