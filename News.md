@@ -12,7 +12,7 @@
     "url": "/en/cfp/history-of-the-web",
     "label": "Check it out & submit your abstract",
     "zap": true,
-    "draft": true
+    "draft": false
   }
 ]
 ```
