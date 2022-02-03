@@ -11,7 +11,8 @@
     "description": "Contribute to our future issue about “Web History of Society and Social Institutions”",
     "url": "/en/cfp/history-of-the-web",
     "label": "Check it out & submit your abstract",
-    "zap": true
+    "zap": true,
+    "draft": true
   }
 ]
 ```
