@@ -13,14 +13,6 @@
     "label": "Check it out & submit your abstract",
     "zap": true,
     "draft": true
-  },
-  {
-    "title": "Special dedicace to Daniele",
-    "description": "How are you?",
-    "url": "/en/cfp/history-of-the-web",
-    "label": "Check it out & submit your abstract",
-    "zap": true,
-    "draft": true
   }
 ]
 ```
