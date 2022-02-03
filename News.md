@@ -15,7 +15,7 @@
     "draft": true
   },
   {
-    "title": "Coucou Daniele",
+    "title": "Special dedicace to Daniele",
     "description": "How are you?",
     "url": "/en/cfp/history-of-the-web",
     "label": "Check it out & submit your abstract",
