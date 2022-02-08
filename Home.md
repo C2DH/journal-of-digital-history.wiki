@@ -1,11 +1,36 @@
 Welcome to the journal-of-digital-history wiki!
 
+## How to create a Call For Papers CFP
+Call for papers are notebooks stored in the [cfp](https://github.com/C2DH/jdh-notebook/tree/master/cfp) folder in the [jdh-notebook](https://github.com/C2DH/jdh-notebook) repo. The absolute url of the raw path is stored in the .env file as `REACT_APP_NOTEBOOK_CFP_BASE_URL` and uses our github proxy. 
+Each folder **must** contain a notebook having the same name and usually contains ancillary assets, like the social media image for instance.
+Open graph values are then stored in the notebook metadata:
+
+```json
+"metadata": {
+  "authors": [],
+  "jdh": {
+   "helmet": {
+    "og:description": "Special issue | Call for Papers",
+    "og:image": "https://raw.githubusercontent.com/C2DH/jdh-notebook/master/cfp/history-of-the-web/socialmediacover.png",
+    "og:title": "Web History of Society and Social Institutions (History Seeing Through the Web)",
+    "twitter:card": "summary_large_image",
+    "twitter:data1": "31 May 2022",
+    "twitter:data2": "30 November 2022",
+    "twitter:label1": "Deadline",
+    "twitter:label2": "Full submissions due",
+    "twitter:site": "@Journal_DigHist"
+   }
+  },
+```
+
+
+
 ## How to update the *News* in the home page
 News on the [homepage](https://journalofdigitalhistory.org/en/) are items loaded from the JSON field in the [News](https://github.com/C2DH/journal-of-digital-history/wiki/News) wiki page.
 Beware: as soon as the changes are committed to the wiki page, the journal website updates contents accordingly as Github doesn't provide wiki with * git branches*. Please check the JSON syntax of the whole block using one of the JSON linters available online, like e.g; [jsonlint](https://jsonlint.com/)
 
 ## How to update the *Guidelines* for the authors
-The contents of the page [Guidelines for authors](https://journalofdigitalhistory.org/en/guidelines) are loaded from a dedicated notebook, [AuthorGuideline.ipynb](https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/AuthorGuideline.ipynb) on the `jdh-notebook` repository. 
+The contents of the page [Guidelines for authors](https://journalofdigitalhistory.org/en/guidelines) are loaded from a dedicated notebook, [AuthorGuideline.ipynb](https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/AuthorGuideline.ipynb) on the `jdh-notebook` repository.
 Beware: as soon as the changes are committed on the `master` branch, the journal website updates contents accordingly. If you want to work on the guidelines without immediately publishing it, create a branch in the repository, test the notebook using the "preview notebook" page on the Journal website and submit a pull request.
 
 ### Note for the developers:
