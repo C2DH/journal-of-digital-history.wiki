@@ -22,7 +22,7 @@ Open graph values are then stored in the notebook metadata:
    }
   },
 ```
-
+You can have a look at our [notebook for a special issue on the history of the Web](https://github.com/C2DH/jdh-notebook/blob/master/cfp/history-of-the-web/history-of-the-web.ipynb) to see how to structure a call for paper notebook.
 
 
 ## How to update the *News* in the home page
