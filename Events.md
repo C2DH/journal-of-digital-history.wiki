@@ -47,13 +47,13 @@
     "description": ""
   },
   {
-    "offsetTop": "0",
+    "offsetTop": "10",
     "date": "2022-07-25",
     "title": "Presentation at DH2022 conference, Tokyo",
     "description": ""
   },
   {
-    "offsetTop": "180",
+    "offsetTop": "120",
     "date": "2022-05-18",
     "title": "Pre-conference \"Atelier\" Humanistica 2022, Montreal",
     "description": ""
