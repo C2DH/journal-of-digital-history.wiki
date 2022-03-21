@@ -1,5 +1,3 @@
-# Terms Of Use
-
 ## Legal Notice
 Consultation of this site is subject to the terms and conditions set out below. By consulting the pages of this site, you agree to respect these terms and conditions. Site editor and contact: Luxembourg Centre for Contemporary and Digital History (C²DH) – University of Luxembourg – 2, avenue de l’Université L-4365 Esch-sur-Alzette (Luxembourg) Tel.: (+352) 46 66 44 1 Email: c2dh@uni.lu. This site is hosted by the University of Luxembourg.
 
