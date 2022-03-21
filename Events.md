@@ -41,19 +41,19 @@
     "description": ""
   },
   {
-    "offsetTop": "80",
+    "offsetTop": "90",
     "date": "2022-02-15",
     "title": "Presentation at OstData Workshop, Brussels",
     "description": ""
   },
   {
-    "offsetTop": "80",
+    "offsetTop": "0",
     "date": "2022-07-25",
     "title": "Presentation at DH2022 conference, Tokyo",
     "description": ""
   },
   {
-    "offsetTop": "160",
+    "offsetTop": "180",
     "date": "2022-05-18",
     "title": "Pre-conference \"Atelier\" Humanistica 2022, Montreal",
     "description": ""
