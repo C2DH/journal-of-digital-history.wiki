@@ -33,6 +33,24 @@
     "date": "2020-11-30",
     "title": "Release of first public version of the platform",
     "description": ""
+  },
+  {
+    "offsetTop": "80",
+    "date": "2022-05-18",
+    "title": "Pre-conference \"Atelier\" Humanistica 2022, Montreal",
+    "description": ""
+  },
+  {
+    "offsetTop": "80",
+    "date": "2022-02-15",
+    "title": "Presentation at OstData Workshop, Brussels",
+    "description": ""
+  },
+  {
+    "offsetTop": "80",
+    "date": "2022-07-25",
+    "title": "Presentation at DH2022 conference, Tokyo",
+    "description": ""
   }
 ]
 ```
