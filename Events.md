@@ -41,7 +41,7 @@
     "description": ""
   },
   {
-    "offsetTop": "90",
+    "offsetTop": "100",
     "date": "2022-02-15",
     "title": "Presentation at OstData Workshop, Brussels",
     "description": ""
