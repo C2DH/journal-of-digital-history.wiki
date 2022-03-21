@@ -42,3 +42,7 @@ The .ipynb file for the template used by the authors is available at the followi
 
 This template path is referenced in the guidelines and belongs to a [template repository](https://github.com/C2DH/template_repo_JDH) that is used by the authors.
 
+
+## How to update the About and Terms of use page contents?
+
+Contents are served via this wiki, resp. [About](https://github.com/C2DH/journal-of-digital-history/wiki/About) and [Terms Of Use](https://github.com/C2DH/journal-of-digital-history/wiki/Terms-Of-Use) pages. The titles and subheading of these pages are stored for the moment being in the `translations.json` file, but soon they'll move to the related wiki page.
