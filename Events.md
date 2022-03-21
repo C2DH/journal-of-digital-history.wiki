@@ -35,9 +35,9 @@
     "description": ""
   },
   {
-    "offsetTop": "80",
-    "date": "2022-05-18",
-    "title": "Pre-conference \"Atelier\" Humanistica 2022, Montreal",
+    "offsetTop": "10",
+    "date": "2022-02-10",
+    "title": "Presentation at Culture Unbound / Linköpings Universiteit",
     "description": ""
   },
   {
@@ -50,6 +50,12 @@
     "offsetTop": "80",
     "date": "2022-07-25",
     "title": "Presentation at DH2022 conference, Tokyo",
+    "description": ""
+  },
+  {
+    "offsetTop": "160",
+    "date": "2022-05-18",
+    "title": "Pre-conference \"Atelier\" Humanistica 2022, Montreal",
     "description": ""
   }
 ]
