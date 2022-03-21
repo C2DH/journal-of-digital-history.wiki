@@ -53,7 +53,7 @@
     "description": ""
   },
   {
-    "offsetTop": "120",
+    "offsetTop": "150",
     "date": "2022-05-18",
     "title": "Pre-conference \"Atelier\" Humanistica 2022, Montreal",
     "description": ""
