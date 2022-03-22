@@ -49,7 +49,7 @@
   {
     "offsetTop": "10",
     "date": "2022-07-25",
-    "title": "Presentation at DH2022 conference, Tokyo",
+    "title": "<a href="https://dh2022.adho.org/">Presentation at DH2022 conference, Tokyo</a>",
     "description": ""
   },
   {
