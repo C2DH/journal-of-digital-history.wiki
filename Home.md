@@ -46,3 +46,16 @@ This template path is referenced in the guidelines and belongs to a [template re
 ## How to update the About and Terms of use page contents?
 
 Contents are served via this wiki, resp. [About](https://github.com/C2DH/journal-of-digital-history/wiki/About) and [Terms Of Use](https://github.com/C2DH/journal-of-digital-history/wiki/Terms-Of-Use) pages. The titles and subheading of these pages are stored for the moment being in the `translations.json` file, but soon they'll move to the related wiki page.
+
+## How To update the __events__ in the milestone section of the homepage?
+
+The list of events is in the JSON field of the [Event](https://github.com/C2DH/journal-of-digital-history/wiki/Events) wiki page: 
+<table><tr><td>
+<img width="100%" alt="Screenshot 2022-03-22 at 11 34 11" src="https://user-images.githubusercontent.com/1181642/159462811-0d89e029-239e-4252-902d-af2657166e2d.png"></td>
+<td><img width="100%" alt="Screenshot 2022-03-22 at 11 36 06" src="https://user-images.githubusercontent.com/1181642/159463102-234346b0-cb53-4b61-ac26-5cd0daf4b16e.png">
+</div></td></tr></table>
+
+Pay attention to the `scrollTop` property: this is the `offset` in px from the horizontal line. It changes its behaviour whether the `top` property is present, becoming the negative offset in px from the horizontal line.
+
+The `title` property contains **html** code, so it is possible to add link using the `<a href=""></a>` tag.
+
