@@ -35,7 +35,7 @@
     "description": ""
   },
   {
-    "offsetTop": "80",
+    "offsetTop": "150",
     "date": "2021-11-08",
     "title": "<a href='https://www.meshs.fr/page/dhnord2021' target='_blank'>Workshop at DH Nord, Lille</a>",
     "description": ""
