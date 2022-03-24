@@ -8,7 +8,7 @@ Questions from our authors
 
 All authors or articles dealing with research about the past (including some aspects of memory studies) are welcomed to publish in the JDH.
 
-Nevertheless, the Journal of Digital History publishes data-driven research articles. The definition of data-driven can be broad and the best ways to find out if your article project fits in are to look at the articles that were already published or to drop an email to [jdh.admin@uni.lu](mailto:jdh.admin@uni.lu). We meet all potential authors either before or shortly after they submitted an abstract.
+Nevertheless, the Journal of Digital History publishes data-driven research articles. The definition of data-driven can be broad and the best ways to find out if your article project fits in is to look at the articles that were already published or to drop an email to [jdh.admin@uni.lu](mailto:jdh.admin@uni.lu). We meet all potential authors either before or shortly after they submitted an abstract.
 
 Many historians or researchers working on the past may be a bit reluctant to publish in the Journal of Digital History as it most often implies to write code or to use our very specific writing environment that is based on Jupyter notebooks.  We advise you to partner up with digital humanists or colleagues from computer sciences, as our published authors already did (see, for instance: [Twitter and feminist commemoration of the 1916 Easter Rising](https://journalofdigitalhistory.org/en/article/SLCj9T3MsrEk))
 
@@ -18,7 +18,7 @@ The Journal of Digital History intends to promote data-driven scholarship and tr
 
 -   a narration layer involving transmedia storytelling - in this layer, authors expose the results of their research, using all narrative means the web offers;
     
--   a hermeneutic layer that explores the methodological implications of using digital tools and data and contains the code written;
+-   a hermeneutic layer that explores the methodological implications of using digital tools and data and contains the written code;
     
 -   a data layer providing access to data, when legally and technically possible.
 
@@ -34,13 +34,13 @@ In any case, if you hesitate to submit an abstract because the difference betwee
 
 Yes, we will accompany you all along the submission, writing, peer reviewing and publication processes.
 
-### What programming languages do we support?
+### What programming languages are supported?
 
 For now, we do support R and python. Jupyter Notebooks can also easily support julia and theoretically many more languages. Nevertheless, and though we try to be flexible and to offer authors the support they need, if you wish to write an article with code written in another language that R or python, please contact us at jdh.admin@uni.lu.
 
 ### How do I cite articles, books, etc?
 
-The JDH’s writing environment is based on Jupyter Notebooks, that offers the possibility to add extensions, including cite2c that connects notebooks to zotero. Zotero is hence a part of our infrastructure that all authors will have to use when writing articles.
+The JDH’s writing environment is based on Jupyter Notebooks, that offers the possibility to add extensions, including cite2c that connects notebooks to Zotero. Zotero is hence a part of our infrastructure that all authors will have to use when writing articles.
 
 ## Peer review
 
@@ -60,7 +60,7 @@ Yes. The JDH encourages diamond open access. There are no author’s fee.
 
 ## Advertising articles
 
-### What is the journal Social media strategy ?
+### What is the journal's social media strategy?
 
 Once your article is ready for publication, we will ask you to send us a summary of the main aspects of your article, in the form of a series of tweets. We will publish those ‘tweets’ on our social media accounts (Twitter and Facebook). 
 
