@@ -82,3 +82,5 @@ The fingerprint (table of contents) on the article overview page:
 - circles along the notebook indicate headings, further away from the circle, subheadings. 
 - additional dots on top of the line and dot indicate the richness of references. 
 Regarding the interaction, users can hover over a cell in order to read the first few words of the given cell and click to navigate to the selected cell. 
+
+A detailed visual explanation for the fingerprint can be found [here](https://vimeo.com/618021919/b04725f547).
