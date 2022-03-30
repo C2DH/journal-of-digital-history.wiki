@@ -67,5 +67,18 @@ Once your article is ready for publication, we will ask you to send us a summary
 ## Readers
 
 ### How to use the table of content?
+There are two types of tables of content (ToC): within the article on the right side and on the article overview page in form of the fingerprint.
 
-### How to read the fingerprints?
+The table of contents within the article page:
+- the size of the dots indicates the level of the heading
+- the color of the text indicates the layer (teal for hermeneutics, black for narrative layer)
+- figures are shown with a small image icon
+- the link icon indicates the latest navigation
+
+The fingerprint (table of contents) on the article overview page:
+- the dotted circle indicates the total notebook
+- inside the circle is the hermeneutics (in teal color), outside the narrative layer (in black). 
+- the color purple indicates cells of code.
+- circles along the notebook indicate headings, further away from the circle, subheadings. 
+- additional dots on top of the line and dot indicate the richness of references. 
+Regarding the interaction, users can hover over a cell in order to read the first few words of the given cell and click to navigate to the selected cell. 
