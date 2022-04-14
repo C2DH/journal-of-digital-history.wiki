@@ -3,7 +3,7 @@
   {
     "title": "The second issue of the Journal of Digital History has been released!",
     "description": "Varia",
-    "url": "/en/articles",
+    "url": "/en/issue/jdh002",
     "label": "Available here!",
     "draft": false
   },
@@ -12,6 +12,14 @@
     "description": "Contribute to our future issue about “Web History of Society and Social Institutions”",
     "url": "/en/cfp/history-of-the-web",
     "label": "Check it out & submit your abstract",
+    "zap": true,
+    "draft": false
+  },
+  {
+    "title": "The first issue of the Journal of Digital History is available",
+    "description": "Scalable historiography: Storytelling, Hermeneutics, Data",
+    "url": "/en/issue/jdh001",
+    "label": "Available here!",
     "zap": true,
     "draft": false
   },
