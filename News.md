@@ -4,7 +4,8 @@
     "title": "The second issue of the Journal of Digital History has been released!",
     "description": "Varia",
     "url": "/en/articles",
-    "label": "Available here!"
+    "label": "Available here!",
+    "draft": false
   },
   {
     "title": "Call for papers for a Special Issue",
