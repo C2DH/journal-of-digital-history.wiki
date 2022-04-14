@@ -1,9 +1,9 @@
 ```json
 [
   {
-    "title": "The first issue of the Journal of Digital History has been released!",
-    "description": "Scalable historiography: Storytelling, Hermeneutics, Data",
-    "url": "/en/issue/jdh001",
+    "title": "The second issue of the Journal of Digital History has been released!",
+    "description": "Varia",
+    "url": "/en/articles",
     "label": "Available here!"
   },
   {
