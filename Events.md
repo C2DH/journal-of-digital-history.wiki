@@ -52,12 +52,6 @@
     "title": "Presentation at OstData Workshop, Brussels",
     "description": ""
   },
-{
-    "offsetTop": "10",
-    "date": "2022-04-19",
-    "title": "Release of the second issue",
-    "description": ""
-  },
   {
     "offsetTop": "10",
     "date": "2022-07-25",
