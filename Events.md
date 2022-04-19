@@ -53,7 +53,7 @@
     "description": ""
   },
 {
-    "offsetTop": "80",
+    "offsetTop": "10",
     "date": "2022-04-19",
     "title": "Release of the second issue",
     "description": ""
