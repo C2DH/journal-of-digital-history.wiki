@@ -56,7 +56,7 @@
     "level": "top",
     "offsetTop": "80",
     "date": "2022-04-19",
-    "title": "<strike>Publication of the second Issue</strike>",
+    "title": "Publication of the second Issue",
     "description": ""
   },
   {
