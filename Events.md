@@ -53,6 +53,13 @@
     "description": ""
   },
   {
+    "level": "top",
+    "offsetTop": "80",
+    "date": "2022-04-19",
+    "title": "<strike>Publication of the second Issue</strike>",
+    "description": ""
+  },
+  {
     "offsetTop": "10",
     "date": "2022-07-25",
     "title": "<a href='https://dh2022.adho.org/' target='_blank'>Workshop at DH2022 conference, Tokyo</a>",
@@ -64,5 +71,6 @@
     "title": "Pre-conference \"Atelier\" Humanistica 2022, Montreal",
     "description": ""
   }
+
 ]
 ```
