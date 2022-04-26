@@ -6,7 +6,7 @@
     "vimeoUrl": "https://player.vimeo.com/video/702077327?h=5df3028ac1",
     "startDate": "2022-04-01",
     "chapterContents": {
-       "Article filtering": [
+       "Filter": [
          "Filtering via keywords and libraries"
        ],
        "Fingerprint navigation": [
