@@ -4,7 +4,7 @@
     "release": "Serenity v3.2.1",
     "title": "What's new?",
     "vimeoUrl": "https://player.vimeo.com/video/702077327?h=5df3028ac1",
-    "startDate": "2022-04-01",
+    "startDate": "2022-04-01T00:00:00.000Z",
     "chapterContents": {
        "Filtering": [
          "Filtering via keywords and libraries"
