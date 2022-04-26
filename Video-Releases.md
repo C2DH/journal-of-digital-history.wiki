@@ -6,12 +6,29 @@
     "vimeoUrl": "https://player.vimeo.com/video/702077327?h=5df3028ac1",
     "startDate": "2022-04-01",
     "chapterContents": {
-       "FAQ": [ 
-         "Frequent Answered Questions" 
+       "Article filtering": [
+         "Filtering via keywords and libraries"
+       ],
+       "Fingerprint navigation": [
+         "Jump to any layer in the notebook"
+       ],
+       "Layer switch": [ 
+         "Improved switch between the layers and deep linking" 
        ],
        "Bokeh": [ 
-         "Support for interactive widgets",
-         "A very nice paragraph max one sentence."
+         "Python library for interactive charts and plots" 
+       ],
+       "FAQ": [ 
+         "Frequent Answered Questions by authors and readers" 
+       ],
+       "Release notes": [ 
+         "Summary of the latest features"
+       ],
+       "Special Issue CFP": [ 
+         "_Web History of Society and Social Institutions_"
+       ],
+       "Feedback": [ 
+         "Share you challenges, joys and suggestions for improvements"
        ]
     }
   }
