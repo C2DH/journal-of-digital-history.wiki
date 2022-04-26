@@ -24,8 +24,8 @@
        "Release notes": [ 
          "Summary of the latest features"
        ],
-       "Special Issue CFP": [ 
-         "_Web History of Society and Social Institutions_"
+       "Special Issue": [ 
+         "CFP: <em>Web History of Society and Social Institutions</em>"
        ],
        "Feedback": [ 
          "Share you challenges, joys and suggestions for improvements"
