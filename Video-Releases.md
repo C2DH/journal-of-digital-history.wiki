@@ -25,7 +25,7 @@
          "Summary of the latest features"
        ],
        "Special Issue": [ 
-         "CFP: <em>Web History of Society and Social Institutions</em>"
+         "CFP: <a href="https://journalofdigitalhistory.org/en/cfp/history-of-the-web"><em>Web History of Society and Social Institutions</em></a>"
        ],
        "Feedback": [ 
          "Share you challenges, joys and suggestions for improvements"
