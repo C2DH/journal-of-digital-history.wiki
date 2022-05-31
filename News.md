@@ -30,6 +30,14 @@
     "label": "Check it out & submit your abstract",
     "zap": true,
     "draft": true
+  },
+  {
+    "title": "Play with your notebook",
+    "description": "Visualise and interact with fingerprint and tagging",
+    "url": "/en/fingerprint-viewer",
+    "label": "Available here!",
+    "zap": true,
+    "draft": false
   }
 ]
 ```
