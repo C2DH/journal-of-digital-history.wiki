@@ -34,7 +34,7 @@
   {
     "title": "Play with your notebook",
     "description": "Visualise and interact with fingerprint and tagging",
-    "url": "/en/fingerprint-viewer",
+    "url": "/en/fingerprint-explained",
     "label": "Available here!",
     "zap": true,
     "draft": false
