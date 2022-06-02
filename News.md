@@ -5,6 +5,7 @@
     "description": "Varia",
     "url": "/en/issue/jdh002",
     "label": "Available here!",
+    "zap": true,
     "draft": false
   },
   {
@@ -12,13 +13,21 @@
     "description": "Scalable historiography: Storytelling, Hermeneutics, Data",
     "url": "/en/issue/jdh001",
     "label": "Available here!",
-    "zap": true,
+    "zap": false,
     "draft": false
   },
   {
     "title": "Play with your notebook",
     "description": "Visualise and interact with fingerprint and tagging",
     "url": "/en/fingerprint-explained",
+    "label": "Available here!",
+    "zap": false,
+    "draft": false
+  },
+  {
+    "title": "Next Workshop",
+    "description": "The JDH team will held a workshop at DH 2022!",
+    "url": "https://dh2022.adho.org/workshops-and-tutorials/wt-10",
     "label": "Available here!",
     "zap": true,
     "draft": false
