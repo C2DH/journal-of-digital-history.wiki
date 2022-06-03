@@ -72,9 +72,9 @@
     "description": ""
   },
   {
-    "offsetTop": "50",
+    "offsetTop": "150",
     "date": "2022-06-17",
-    "title": "DH 2022 Tokyo Commemorative Lecture",
+    "title": "DH 2022 Tokyo Pre-Conference Lecture",
     "description": ""
   },
   {
