@@ -1,6 +1,14 @@
 ```json
 [
   {
+    "title": "Digital Tools",
+    "description": "cfp",
+    "url": "/en/cfp/digital-tools",
+    "label": "Available here!",
+    "zap": true,
+    "draft": false
+  },
+  {
     "title": "The second issue of the Journal of Digital History has been released!",
     "description": "Varia",
     "url": "/en/issue/jdh002",
