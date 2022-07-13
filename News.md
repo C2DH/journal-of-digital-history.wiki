@@ -1,7 +1,7 @@
 ```json
 [
   {
-    "title": "Call for papers for a special issue",
+    "title": "Call for Papers for a Special Issue",
     "description": "Digital Tools",
     "url": "/en/cfp/digital-tools",
     "label": "Read the CfP",
