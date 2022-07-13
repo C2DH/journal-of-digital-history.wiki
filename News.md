@@ -17,6 +17,14 @@
     "draft": false
   },
   {
+    "title": "Next Workshop",
+    "description": "The JDH team will held a workshop at DH 2022!",
+    "url": "https://dh2022.adho.org/workshops-and-tutorials/wt-10",
+    "label": "Available here!",
+    "zap": true,
+    "draft": false
+  },
+  {
     "title": "The first issue of the Journal of Digital History is available",
     "description": "Scalable historiography: Storytelling, Hermeneutics, Data",
     "url": "/en/issue/jdh001",
@@ -30,14 +38,6 @@
     "url": "/en/fingerprint-explained",
     "label": "Available here!",
     "zap": false,
-    "draft": false
-  },
-  {
-    "title": "Next Workshop",
-    "description": "The JDH team will held a workshop at DH 2022!",
-    "url": "https://dh2022.adho.org/workshops-and-tutorials/wt-10",
-    "label": "Available here!",
-    "zap": true,
     "draft": false
   }
 ]
