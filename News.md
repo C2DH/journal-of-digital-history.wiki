@@ -22,7 +22,7 @@
     "url": "https://dh2022.adho.org/workshops-and-tutorials/wt-10",
     "label": "Available here!",
     "zap": true,
-    "draft": false
+    "draft": true
   },
   {
     "title": "The first issue of the Journal of Digital History is available",
@@ -30,7 +30,7 @@
     "url": "/en/issue/jdh001",
     "label": "Available here!",
     "zap": false,
-    "draft": false
+    "draft": true
   },
   {
     "title": "Play with your notebook",
