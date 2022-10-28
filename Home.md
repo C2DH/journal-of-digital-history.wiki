@@ -81,7 +81,6 @@ The JSON code block contain a **list** of release notifications that contains th
          "chapter description that appears in the popup"
        ]
      }
-    }
   }
 ]
 ```
