@@ -60,3 +60,50 @@ Pay attention to the `scrollTop` property: this is the `offset` in px from the h
 The `title` property contains **html** code, so it is possible to add link using the `<a href=""></a>` tag.
 
 https://docs.google.com/spreadsheets/d/1KDNVROeocQy2hwqsD_5aoc9imGbC5ytIKGKBIkNq1co/edit#gid=0
+
+
+## How to update the What's news popup
+
+The popup modal dialog window pops up whenever a new `entry` is added to the [Video-Releases](https://github.com/C2DH/journal-of-digital-history/wiki/Video-Releases) wiki inside the JSON code block and **always** refers to a Vimeo video with **chapters**, see [chapters docs](https://vimeo.zendesk.com/hc/en-us/articles/360039248371-Chapters). 
+The JSON is a *list* of release notifications, each containing the notification date `startDate` as valid ISO date referring to the Vimeo video. Chapters labels used in Vimeo are then used as 
+
+The JSON code block contain a **list** of release notifications that contains the notification date `startDate` as valid ISO date and must refer to the Vimeo video and to its chapters. The frontend app only loads the first object, so the JSON block usually looks like this:
+
+```json
+[
+  {
+     "release": "Your awesome release title and version",
+     "title": "What's new?",
+     "vimeoUrl": "https://player.vimeo.com/video/763441666?h=1efefa8f4c",
+     "startDate": "2022-10-28T00:00:00.000Z",
+     "chapterContents": {
+       "chapter label as it is written in your Vimeo chapter": [
+         "chapter description that appears in the popup"
+       ]
+     }
+    }
+  }
+]
+```
+
+This is how it looks:
+
+<img width="500" alt="Screenshot 2022-10-28 at 10 02 30" src="https://user-images.githubusercontent.com/1181642/198536290-d31b8315-d69c-4435-80c4-32a209918dfc.png">
+
+### Note for the developers:
+We included the wiki url that contains the JSON contents in the [.env](https://github.com/C2DH/journal-of-digital-history/blob/develop/.env) file of the project as REACT_APP_WIKI_VIDEO_RELEASES variable. 
+This corresponds to the wiki `.md` source file. In our case the source file is [Video-Releases.md](https://raw.githubusercontent.com/wiki/c2dh/journal-of-digital-history/Video-Releases.md)
+ If the file is renamed or moved place, just remember to update the env file.
+
+Relevant code in the `VideoReleaseLazy` component, check the console:
+
+```javascript
+if (currentRelease.startDate < releaseNotified) {
+    console.info('%creleaseNotified', 'font-weight: bold', 'already notified, skipping.')
+    return null
+  } else {
+    console.info('%creleaseNotified', 'font-weight: bold', 'please notify!',
+      '\n - releaseNotified date:', releaseNotified,
+      '\n - currentRelease.startTime:', currentRelease.startDate)
+  }
+```
