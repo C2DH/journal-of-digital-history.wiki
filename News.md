@@ -4,7 +4,7 @@
     "title": "Guideline Update",
     "description": "Easy setup of the writing environment, automatic incrementation of figures and tables, and much more to discover!",
     "url": "/en/guidelines",
-    "label": "Read the Guidelines now",
+    "label": "Explore now",
     "zap": true,
     "draft": false
   },
