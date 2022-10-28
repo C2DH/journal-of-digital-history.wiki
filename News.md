@@ -1,5 +1,13 @@
 ```json
 [
+   {
+    "title": "Guideline Update",
+    "description": "Easy setup of the writing environment, automatic incrementation of figures and tables, and much more to discover!",
+    "url": "/en/guidelines",
+    "label": "Read the Guidelines now",
+    "zap": true,
+    "draft": false
+  },
   {
     "title": "Call for Papers for a Special Issue",
     "description": "Digital Tools",
