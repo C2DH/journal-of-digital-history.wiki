@@ -4,7 +4,7 @@
      "release": "Tardis v4",
     "title": "What's new?",
     "vimeoUrl": "https://player.vimeo.com/video/763441666?h=1efefa8f4c",
-    "startDate": "2022-04-01T00:00:00.000Z",
+    "startDate": "2022-10-28T00:00:00.000Z",
     "chapterContents": {
        "Easy writing environment setup": [
          "Setting up your writing environment is super easy now. Check out the guide for Windows and Mac on how to start writing your notebook via Docker!"
