@@ -1,13 +1,5 @@
 ```json
 [
-  {
-    "title": "Call for Papers for a Special Issue",
-    "description": "Digital Tools",
-    "url": "/en/cfp/digital-tools",
-    "label": "Read the CfP",
-    "zap": true,
-    "draft": false
-  },
  {
     "title": "Guideline Update",
     "description": "Easy setup of the writing environment, automatic incrementation of figures and tables, and much more to discover!",
