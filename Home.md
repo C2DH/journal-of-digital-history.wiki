@@ -25,6 +25,13 @@ Open graph values are then stored in the notebook metadata:
 You can have a look at our [notebook for a special issue on the history of the Web](https://github.com/C2DH/jdh-notebook/blob/master/cfp/history-of-the-web/history-of-the-web.ipynb) to see how to structure a call for paper notebook.
 
 
+## How to update the title and the introduction in the *Homepage*
+Introduction on the [homepage](https://journalofdigitalhistory.org/en/) is loaded from the markdown of the wiki [Homepage](https://github.com/C2DH/journal-of-digital-history/wiki/Homepage)
+
+### Note for the developers:
+> The url shipping the source markdown has been included in the [.env](https://github.com/C2DH/journal-of-digital-history/blob/develop/.env) file of the project as `REACT_APP_WIKI_HOMEPAGE` variable. If the page is renamed or moved, just remember to update the env file.
+
+
 ## How to update the *News* in the home page
 News on the [homepage](https://journalofdigitalhistory.org/en/) are items loaded from the JSON field in the [News](https://github.com/C2DH/journal-of-digital-history/wiki/News) wiki page.
 Beware: as soon as the changes are committed to the wiki page, the journal website updates contents accordingly as Github doesn't provide wiki with * git branches*. Please check the JSON syntax of the whole block using one of the JSON linters available online, like e.g; [jsonlint](https://jsonlint.com/)
