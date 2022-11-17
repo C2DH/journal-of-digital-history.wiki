@@ -33,6 +33,8 @@ JDH is based on a double-blind peer review process.
 ### Andreas Fickers
 [Andreas Fickers](https://www.c2dh.uni.lu/people/andreas-fickers) is **Editor-in-Chief** of the journal. He is Professor and Director of the C²DH, University of Luxembourg.
 
+---
+
 ### Edward Ayers 
 [Edward Ayers](https://www.edwardayers.com/) is Tucker-Boatwright Professor of the Humanities and President Emeritus at the University of Richmond.
 
