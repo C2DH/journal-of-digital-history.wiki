@@ -94,3 +94,10 @@ Emmanuel Ngué Um is specialised in African linguistics and digital humanities. 
 
 ### Gerben Zaagsma
 [Gerben Zaagsma](https://www.c2dh.uni.lu/people/gerben-zaagsma) is Assistant Professor at the C²DH, University of Luxembourg.
+
+---
+
+### Contributions from all subfields of (digital) history are welcome!
+
+We are looking for articles whose structure and argument demonstrate the value of our approach based on the principle of interconnected narrative, hermeneutic and data layers.
+      
