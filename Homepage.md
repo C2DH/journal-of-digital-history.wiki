@@ -4,7 +4,7 @@ As an international, academic, peer-reviewed and open-access journal, the Journa
 
 Our journal aims to become the central hub of critical debate and discussion in the 
 field of Digital History by offering an innovative publication platform, promoting a 
-new form of data-driven scholarship and of transmedia storytelling in the historical 
+new form of data-driven scholarship and of  <span style='background: var(--primary)'>transmedia storytelling]</span> in the historical 
 sciences.
 
 ---
