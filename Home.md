@@ -9,7 +9,9 @@ Each folder **must** contain a notebook having the same name and usually contain
 
 ### Insert metadata for the social metadata
 
-Open graph values are then stored in the notebook metadata:
+Insert the metadata at the notebook level related to the social media.
+For notebook level: in the Jupyter Notebook Toolbar go to Edit -> Edit Notebook Metadata.
+Insert the JSON structure with the appropriate values.
 
 ```json
   "authors": [],
