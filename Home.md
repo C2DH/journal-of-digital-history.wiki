@@ -1,12 +1,17 @@
 Welcome to the journal-of-digital-history wiki!
 
 ## How to create a Call For Papers CFP
+
+### Create a notebook 
+
 Call for papers are notebooks stored in the [cfp](https://github.com/C2DH/jdh-notebook/tree/master/cfp) folder in the [jdh-notebook](https://github.com/C2DH/jdh-notebook) repo. The absolute url of the raw path is stored in the .env file as `REACT_APP_NOTEBOOK_CFP_BASE_URL` and uses our github proxy. 
 Each folder **must** contain a notebook having the same name and usually contains ancillary assets, like the social media image for instance.
+
+### Insert metadata for the social metadata
+
 Open graph values are then stored in the notebook metadata:
 
 ```json
-"metadata": {
   "authors": [],
   "jdh": {
    "helmet": {
@@ -19,11 +24,14 @@ Open graph values are then stored in the notebook metadata:
     "twitter:label1": "Deadline",
     "twitter:label2": "Full submissions due",
     "twitter:site": "@Journal_DigHist"
-   }
-  },
+   },
 ```
 You can have a look at our [notebook for a special issue on the history of the Web](https://github.com/C2DH/jdh-notebook/blob/master/cfp/history-of-the-web/history-of-the-web.ipynb) to see how to structure a call for paper notebook.
 
+### Generate social media
+
+The template is available [here](https://www.figma.com/file/OZZ1Zy4lIbepEcWmMtCUZw/social-media-asset?node-id=803%3A814&t=w4QrH76ePRy2I69W-0)
+The image need to be inserted in the cfp notebook folder.
 
 ## How to update the title and the introduction in the *Homepage*
 Introduction on the [homepage](https://journalofdigitalhistory.org/en/) is loaded from the markdown of the wiki [Homepage](https://github.com/C2DH/journal-of-digital-history/wiki/Homepage)
