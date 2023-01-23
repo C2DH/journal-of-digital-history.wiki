@@ -1,6 +1,14 @@
 ```json
 [
- {
+   {
+    "title": "New CFP!",
+    "description": "Call for papers for an open ended issue: “Teaching digital history”",
+    "url": "/en/cfp/teaching",
+    "label": "Read and submit!",
+    "zap": false,
+    "draft": false
+  },
+  {
     "title": "Guideline Update",
     "description": "Easy setup of the writing environment, automatic incrementation of figures and tables, and much more to discover!",
     "url": "/en/guidelines",
