@@ -4,9 +4,9 @@
     "title": "New CFP!",
     "description": "Call for papers for an open ended issue: “Teaching digital history”",
     "url": "/en/cfp/teaching",
-    "label": "Read and submit!",
+    "label": "Read and submit",
     "zap": false,
-    "draft": false
+    "draft": true
   },
   {
     "title": "Guideline Update",
