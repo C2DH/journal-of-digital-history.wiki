@@ -5,7 +5,7 @@
     "description": "Call for papers for an open ended issue: “Teaching digital history”",
     "url": "/en/cfp/teaching",
     "label": "Read and submit",
-    "zap": false,
+    "zap": true,
     "draft": true
   },
   {
