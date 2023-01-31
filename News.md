@@ -6,7 +6,7 @@
     "url": "/en/cfp/teaching",
     "label": "Read and submit",
     "zap": true,
-    "draft": true
+    "draft": false
   },
   {
     "title": "Guideline Update",
