@@ -56,6 +56,10 @@ JDH is based on a double-blind peer review process.
 ### Helle Strandgaard Jensen 
 [Helle Strandgaard Jensen](https://pure.au.dk/portal/en/persons/helle-strandgaard-jensen(485aac19-3feb-4690-9534-ec38dae852d6).html) is Associate Professor and Co-director of the Center for Digital History Aarhus, CEDHAR at Aarhus University.
 
+### Mareike König
+[Mareike König](https://orcid.org/0000-0002-8189-8574) is deputy director of the German Historical Institute in Paris and head of its Library and Digital Humanities Department.
+
+
 ### Dilton Maynard 
 [Dilton Maynard](https://ufs-br.academia.edu/DiltonMaynard) is Associate Professor in the Department of History at the Federal University of Sergipe.
 
