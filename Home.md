@@ -159,3 +159,5 @@ As you can see, our *skimmed* action`c2dh/journal-of-digital-history-ipynb-skim-
 ```
 
 The label of the url, in our case "Quick introduction to the figures" will be displayed in the website in the table of contents.
+
+8. Finally, run the task from [action page](https://github.com/C2DH/jdh-notebook/actions/workflows/prepare-guideline-notebooks.yml)
