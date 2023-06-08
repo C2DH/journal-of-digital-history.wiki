@@ -134,7 +134,7 @@ if (currentRelease.startDate < releaseNotified) {
 
 4. Then add `-raw' to the file name, so that you would have this as file name: `introduction-to-figures-raw.ipynb`.
 
-5. Now, add a correctly identifiable section to the github action defined in `./.github/workflows/prepare-guideline-notebooks.yml`, checking the `name` and `id` properties:
+5. Now, add a correctly identifiable section **before** the line `- name: commit action` to the github action defined in `./.github/workflows/prepare-guideline-notebooks.yml`, checking the `name` and `id` properties:
 
 ```yaml
   - 
