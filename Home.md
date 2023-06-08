@@ -123,3 +123,39 @@ if (currentRelease.startDate < releaseNotified) {
       '\n - currentRelease.startTime:', currentRelease.startDate)
   }
 ```
+
+## How to write the contents for the Guidelines page
+
+1. Create a new Jupyter Notebook file (in VS code it is much easier, because it is markdown + python). Add the content and instructions specific to the section of the guideline you want to cover. Include any necessary code snippets, explanations or examples.
+
+2. Do not use the first header level, but only the second and optionally the third (only if really necessary).
+
+3. Save the Jupyter Notebook file with a user-friendly file name: **only** lowercase characters `a-z` and `-` instead of spaces. The file name will be used on the web as part of the url, i.e. always imagine the file name in context, e.g. for an imaginary "introduction to figures" we would expect something like `https://journalofdigitalhistory.org/en/guidelines/introduction-to-figures`.
+
+4. Then add `-raw' to the file name, so that you would have this as file name: `introduction-to-figures-raw.ipynb`.
+
+5. Now, add a correctly identifiable section to the github action defined in `./.github/workflows/prepare-guideline-notebooks.yml`, checking the `name` and `id` properties:
+
+```yaml
+  - 
+    name: Introduction to figures
+    id: introduction-to-figures
+    uses: c2dh/journal-of-digital-history-ipynb-skim-action@master
+    with:
+      notebook: 'examples/Author_Guideline/introduction-to-figures-raw.ipynb'
+      output_notebook: 'examples/Author_Guideline/introduction-to-figures.ipynb'
+```
+
+As you can see, our *skimmed* action`c2dh/journal-of-digital-history-ipynb-skim-action` will skim the "raw" notebook and will save the results in the file name defined in the `output_notebook` variable.
+
+6. Take note of the github url where you can *preview* the notebook, e.g. https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/introduction-to-figures.ipynb
+
+7. Edit the wiki page [Guidelines](https://github.com/C2DH/journal-of-digital-history/wiki/Guidelines/_edit) and add the link to the notebook to the relevant section - feel free to add another section if needed.
+
+```markdown
+## Figures
+
+[Quick introduction to the figures](https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/introduction-to-figures.ipynb)
+```
+
+The label of the url, in our case "Quick introduction to the figures" will be displayed in the website in the table of contents.
