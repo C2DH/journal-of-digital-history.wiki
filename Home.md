@@ -160,4 +160,6 @@ As you can see, our *skimmed* action`c2dh/journal-of-digital-history-ipynb-skim-
 
 The label of the url, in our case "Quick introduction to the figures" will be displayed in the website in the table of contents.
 
+
 8. Finally, run the task from [action page](https://github.com/C2DH/jdh-notebook/actions/workflows/prepare-guideline-notebooks.yml)
+<img width="413" alt="Screenshot 2023-06-08 at 15 36 38" src="https://github.com/C2DH/journal-of-digital-history/assets/1181642/6c97b297-c3dc-4a79-a8bc-3e59cfe5945f">
