@@ -72,6 +72,9 @@ Emmanuel Ngué Um is specialised in African linguistics and digital humanities. 
 ### Julia Noordegraaf
 [Julia Noordegraaf](https://www.uva.nl/profiel/n/o/j.j.noordegraaf/j.j.noordegraaf.html) is Professor of Digital Heritage in the Department of Media Studies at the University of Amsterdam.
 
+### Eva Pfanzelter
+[Eva Pfanzelter](https://www.uibk.ac.at/zeitgeschichte/mitarbeiterinnen/pfanzelter.html.en) is Associate Professor at the Department of Contemporary History, University of Innsbruck, Austria.
+
 ### Mirjam Pfeiffer
 [Mirjam Pfeiffer](https://c2dh.uni.lu/people/mirjam-pfeiffer) is a User Experience and User Interaction Designer at the C²DH, University of Luxembourg.
 
