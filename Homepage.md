@@ -76,7 +76,7 @@ Emmanuel Ngué Um is specialised in African linguistics and digital humanities. 
 [Mirjam Pfeiffer](https://c2dh.uni.lu/people/mirjam-pfeiffer) is a User Experience and User Interaction Designer at the C²DH, University of Luxembourg.
 
 ### Nadezhda Povroznik
-[Nadezhda Povroznik](http://povroznik.com/eng/) is Associate Professor at the Department of the Interdisciplinary Historical Research and a Head of the Center for Digital Humanities at Perm State University.
+[Nadezhda Povroznik](http://povroznik.com/eng/) is Research Associate at the Institute for History (FG Humanities Data Science and Methodology), Technical University of Darmstadt.
 
 ### Valérie Schafer
 [Valérie Schafer](https://www.c2dh.uni.lu/people/valerie-schafer) is Professor at the C²DH, University of Luxembourg.
