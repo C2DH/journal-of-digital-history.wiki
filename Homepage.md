@@ -44,6 +44,9 @@ JDH is based on a double-blind peer review process.
 ### Stefano Dall'Aglio 
 [Stefano Dall'Aglio](https://www.unive.it/data/people/20962884) is Associate Professor of Early Modern History at the Venice Centre for Digital and Public Humanities at Ca' Foscari University of Venice.
 
+### Johanna Drucker
+[Johanna Drucker](http://johannadrucker.net/) is the Breslauer Professor of Bibliographical Studies in the Department of Information Studies at UCLA.
+
 ### Elisabeth Guerard
 [Elisabeth Guerard](https://c2dh.uni.lu/people/elisabeth-guerard) is a Developer at the C²DH, University of Luxembourg.
 
