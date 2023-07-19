@@ -1,5 +1,13 @@
 ```json
 [
+{
+    "title": "We are looking for experts for our peer-review!",
+    "description": "Getting involved in the peer review process can be a highly rewarding experience that can also improve your own research and help to further your career.",
+    "url": "https://www.surveymonkey.com/r/CG35VJZ",
+    "label": "Become a reviewer",
+    "zap": true,
+    "draft": true
+  },
    {
     "title": "New CFP!",
     "description": "Call for papers for an open ended issue: “Teaching digital history”",
