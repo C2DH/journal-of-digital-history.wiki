@@ -1,8 +1,8 @@
 ```json
 [
 {
-    "title": "We are looking for experts for our peer-review!",
-    "description": "Getting involved in the peer review process can be a highly rewarding experience that can also improve your own research and help to further your career.",
+    "title": "Become a reviewer!",
+    "description": "",
     "url": "https://www.surveymonkey.com/r/CG35VJZ",
     "label": "Become a reviewer",
     "zap": true,
