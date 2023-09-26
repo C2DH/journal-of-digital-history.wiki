@@ -1,7 +1,7 @@
 ```json
 [
 {
-    "title": "Become a reviewer!",
+    "title": "Become a reviewer for the Journal of Digital History!",
     "description": "",
     "url": "https://www.surveymonkey.com/r/CG35VJZ",
     "label": "Become a reviewer",
