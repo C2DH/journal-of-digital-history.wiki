@@ -6,7 +6,7 @@
     "url": "https://www.surveymonkey.com/r/CG35VJZ",
     "label": "Become a reviewer",
     "zap": true,
-    "draft": true
+    "draft": false
   },
    {
     "title": "New CFP!",
