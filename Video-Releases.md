@@ -13,7 +13,7 @@
          "Showing the article title at the top of the Table of Contents when scrolling"
        ],
        "Play with the article": [ 
-         "New button "Play with the article" offering a jump to myBinder, Github and Dataverse" 
+         "New button _Play with the article_ offering a jump to myBinder, Github and Dataverse" 
        ],
        "Become a reviewer": [ 
          "Become a reviewer for the Journal of Digital History" 
