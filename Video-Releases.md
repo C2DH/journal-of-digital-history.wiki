@@ -3,7 +3,7 @@
   {
      "release": "Endurance v1",
     "title": "What's new?",
-    "vimeoUrl": "https://player.vimeo.com/video/889906166?h=6ac9e598af",
+    "vimeoUrl": "https://player.vimeo.com/video/889957261?h=3b167df7cf",
     "startDate": "2023-12-01T00:00:00.000Z",
     "chapterContents": {
        "Guideline update": [
