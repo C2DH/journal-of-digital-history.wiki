@@ -4,7 +4,7 @@
      "release": "Endurance v1",
     "title": "What's new?",
     "vimeoUrl": "https://player.vimeo.com/video/889957261?h=3b167df7cf",
-    "startDate": "2023-12-01T00:00:00.000Z",
+    "startDate": "2022-10-28T00:00:00.000Z",
     "chapterContents": {
        "Guideline update": [
          "Guideline update with a split between an overall overview, Styling and make up, Installation Guide for Windows and Mac"
