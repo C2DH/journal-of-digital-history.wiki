@@ -1,27 +1,29 @@
-```json
 [
   {
-     "release": "Tardis v4",
+     "release": "Endurance v1",
     "title": "What's new?",
-    "vimeoUrl": "https://player.vimeo.com/video/763441666?h=1efefa8f4c",
-    "startDate": "2022-10-28T00:00:00.000Z",
+    "vimeoUrl": "https://player.vimeo.com/video/889906166?h=6ac9e598af",
+    "startDate": "2023-12-01T00:00:00.000Z",
     "chapterContents": {
-       "Easy writing environment setup": [
-         "Setting up your writing environment is super easy now. Check out the guide for Windows and Mac on how to start writing your notebook via Docker!"
+       "Guideline update": [
+         "Guideline update with a split between an overall overview, Styling and make up, Installation Guide for Windows and Mac"
        ],
-       "Guidance map of creating an article": [
-         "Now the guideline offers a map to give orientation on the different stages of creating an article in the Journal of Digital History."
+       "Article title over Table of Contents": [
+         "Showing the article title at the top of the Table of Contents when scrolling"
        ],
-       "Automatic figure and table incrementation": [ 
-         "Figures and tables can now be tagged using “figure-” or “table-”, adding a unique name, and ending with “-*” while automatically incrementing." 
+       "Play with the article": [ 
+         "New button "Play with the article" offering a jump to myBinder, Github and Dataverse" 
        ],
-       "User-friendly layer switch": [ 
-         "Switching between the narrative and hermeneutic layer has been made more user-friendly. Additionally, a back button assists by going back to the previous section of reading. On the table of contents, an anchor symbol highlights the most recent navigation." 
+       "Become a reviewer": [ 
+         "Become a reviewer for the Journal of Digital History" 
        ],
-       "Feedback": [ 
-         "Share you challenges, joys and suggestions for improvements"
+       "Github script for notebook check": [ 
+         "Github script for authors to test their notebook to count total cells and determine type of cell, check URLs and their validity, check mandatory or invalid tags, check citations and markdown"
+       ],
+       "Dialog tag": [ 
+         "New tags for dialog and sound"
        ]
+
     }
   }
 ]
-```
