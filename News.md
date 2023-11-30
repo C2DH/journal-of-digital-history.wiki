@@ -1,6 +1,14 @@
 ```json
 [
 {
+    "title": "Endurance v1",
+    "description": "Our latest release comes with a new Github script to check the notebook, options to play with the article and much more!",
+    "url": "https://player.vimeo.com/video/889906166?h=6ac9e598af",
+    "label": "Become a reviewer",
+    "zap": true,
+    "draft": false
+  },
+{
     "title": "Become a reviewer for the Journal of Digital History!",
     "description": "",
     "url": "https://www.surveymonkey.com/r/CG35VJZ",
@@ -18,7 +26,7 @@
   },
   {
     "title": "Guideline Update",
-    "description": "Easy setup of the writing environment, automatic incrementation of figures and tables, and much more to discover!",
+    "description": "More overview on initial set up, styling, and much more to discover!",
     "url": "/en/guidelines",
     "label": "Explore now",
     "zap": true,
