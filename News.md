@@ -1,10 +1,10 @@
 ```json
 [
 {
-    "title": "Endurance v1",
+    "title": "Endurance v1 Release",
     "description": "Our latest release comes with a new Github script to check the notebook, options to play with the article and much more!",
     "url": "https://player.vimeo.com/video/889906166?h=6ac9e598af",
-    "label": "Become a reviewer",
+    "label": "Watch video",
     "zap": true,
     "draft": false
   },
