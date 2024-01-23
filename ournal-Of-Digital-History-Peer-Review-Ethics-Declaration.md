@@ -1,4 +1,3 @@
-# Journal Of Digital History Peer Review Ethics Declaration
 (based on: https://www.cambridge.org/core/services/peer-review/ethics-in-peer-review)
 
 6.11.2023
