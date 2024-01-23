@@ -23,8 +23,6 @@ _Bettina de Keijzer_ is a Senior Product Manager for Digital at De Gruyter. [Flo
 ### Peer Review Ethics Declaration
 (based on: https://www.cambridge.org/core/services/peer-review/ethics-in-peer-review)
 
-6.11.2023
-
 The Journal of Digital History (JDH) is a joint initiative of the Luxembourg Centre for Contemporary and Digital History (C²DH) at the University of Luxembourg and the De Gruyter publishing group. The journal serves as a forum for critical debate and discussion in the field of digital history by offering an innovative publication platform and promoting a new form of data-driven scholarship and of transmedia storytelling in the historical sciences. As an international peer-reviewed open access journal, the JDH sets new standards in history publishing based on a novel multi-layered approach. Based on code notebooks, articles include:
 
 - a narration layer exploring the possibilities of multimedia storytelling;
@@ -33,13 +31,15 @@ The Journal of Digital History (JDH) is a joint initiative of the Luxembourg Cen
 
 Starting January 2024[^before], the *Journal of Digital History* follows a single-blind peer-review policy, meaning that reviewers know the name of author(s) of article they review, but that authors do not know their article's reviewers. This policy has been chosen after careful consideration and validation by the Journal's board, as it best fits the Journal's values and specificities. This policy might be changed in the coming years, as the question of the open peer review will be considered. In any cases, any changes will be publicly announced.
 
-[^before]: Before 2024, the JDH followed a double-blind peer review process. One of the things that had us change our minds is the difficulty to find peer reviewers, the workload for our editors, that is quite high as the Journal -- using jupyter notebooks -- has already a very specific way to publish articles.
+[before]: Before 2024, the JDH followed a double-blind peer review process. One of the things that had us change our minds is the difficulty to find peer reviewers, the workload for our editors, that is quite high as the Journal -- using jupyter notebooks -- has already a very specific way to publish articles.
 
 Nevertheless the *Journal of Digital History*'s editorial team and board are conscious that a single-blind peer review process can lead to many biases, most often unconscious, linked for instance to gender or origins of authors. This document is hence aimed at peer reviewers, to promote ethical review practices. Our wish is to publish articles based on rigorous and ethically sound research.
 
 After careful examination of several other journal's statement on ethical peer review process, we have retained five points, inspired by [Cambridge University Press](https://www.cambridge.org/core/services/peer-review/ethics-in-peer-review), a texte that follows [COPE](https://publicationethics.org/peerreview) guidelines.
 
+Read More Here
 
 ### Thanks to the reviewers of 2023
 
-table
+| Dr. Cameron CAMPBELL  | Dr. Cameron Campbell [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0001-6277-1941)  |
+| Fifth Reviewer | Sixth Reviewer  |
