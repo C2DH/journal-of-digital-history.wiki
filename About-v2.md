@@ -21,7 +21,6 @@ _Bettina de Keijzer_ is a Senior Product Manager for Digital at De Gruyter. [Flo
 
 
 ### Peer Review Ethics Declaration
-(based on: [Ethics in Peer Review, Cambridge University Press ](https://www.cambridge.org/core/services/peer-review/ethics-in-peer-review))
 
 [...]
 
