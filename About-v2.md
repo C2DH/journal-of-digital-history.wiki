@@ -39,7 +39,7 @@ After careful examination of several other journal's statement on ethical peer r
 
 [...]
 
-[Read More here](https://github.com/C2DH/journal-of-digital-history/wiki/Journal-Of-Digital-History-Peer-Review-Ethics-Declaration)
+[Read more here](https://github.com/C2DH/journal-of-digital-history/wiki/Journal-Of-Digital-History-Peer-Review-Ethics-Declaration)
 
 ### Thanks to the reviewers of 2023
 
