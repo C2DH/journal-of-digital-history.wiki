@@ -41,6 +41,6 @@ Read More Here
 
 ### Thanks to the reviewers of 2023
 
-| First Reviewer | Second Reviewer | Third Reviewer |
+| Reviewer | Reviewer | Reviewer |
 |----------------|-----------------|----------------|
 | Dr. Cameron Campbell [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0001-6277-1941)  | Dr. Dilton Maynard | Third Reviewer |
