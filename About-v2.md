@@ -29,7 +29,7 @@ The Journal of Digital History (JDH) is a joint initiative of the Luxembourg Cen
 - a hermeneutic layer highlighting the methodological implications of using digital tools, data and code;
 - a data layer providing access to data and making it reusable (when possible).
 
-Starting January 2024[^before], the *Journal of Digital History* follows a single-blind peer-review policy, meaning that reviewers know the name of author(s) of article they review, but that authors do not know their article's reviewers. This policy has been chosen after careful consideration and validation by the Journal's board, as it best fits the Journal's values and specificities. This policy might be changed in the coming years, as the question of the open peer review will be considered. In any cases, any changes will be publicly announced.
+Starting January 2024 [before], the *Journal of Digital History* follows a single-blind peer-review policy, meaning that reviewers know the name of author(s) of article they review, but that authors do not know their article's reviewers. This policy has been chosen after careful consideration and validation by the Journal's board, as it best fits the Journal's values and specificities. This policy might be changed in the coming years, as the question of the open peer review will be considered. In any cases, any changes will be publicly announced.
 
 [before]: Before 2024, the JDH followed a double-blind peer review process. One of the things that had us change our minds is the difficulty to find peer reviewers, the workload for our editors, that is quite high as the Journal -- using jupyter notebooks -- has already a very specific way to publish articles.
 
