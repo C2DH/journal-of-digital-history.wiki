@@ -37,7 +37,9 @@ Nevertheless the *Journal of Digital History*'s editorial team and board are con
 
 After careful examination of several other journal's statement on ethical peer review process, we have retained five points, inspired by [Cambridge University Press](https://www.cambridge.org/core/services/peer-review/ethics-in-peer-review), a texte that follows [COPE](https://publicationethics.org/peerreview) guidelines.
 
-Read More [here](https://github.com/C2DH/journal-of-digital-history/wiki/Journal-Of-Digital-History-Peer-Review-Ethics-Declaration)
+[...]
+
+[Read More here](https://github.com/C2DH/journal-of-digital-history/wiki/Journal-Of-Digital-History-Peer-Review-Ethics-Declaration)
 
 ### Thanks to the reviewers of 2023
 
