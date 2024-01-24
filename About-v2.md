@@ -36,7 +36,137 @@ After careful examination of several other journal's statement on ethical peer r
 
 [Read more](https://github.com/C2DH/journal-of-digital-history/wiki/Journal-Of-Digital-History-Peer-Review-Ethics-Declaration)
 
-### Thanks to the reviewers of 2023
+### Thanks to our 2023 reviewers
 
-Dr. Cameron Campbell [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0001-6277-1941)  
-Dr. Dilton Maynard
+Cameron Campbell 
+Dilton Maynard
+
+Adamczyk, Beata 
+Anjali, A. 
+Armand, Cécile 
+Aurich, Dagny 
+Autin, Louis 
+Ayers, Edward
+Barret, Benjamin
+Bergamini, Enrico
+Biryukov, Maria
+Blevins, Cameron
+Britt, Andrew
+Brown, Elspeth
+Brügger, Niels
+Buccalon, Bruno
+Bunout, Estelle
+Campbell, Cameron
+Casella, Laura
+Clavert, Frédéric
+Clematide, Simon
+Cooper, Sarah
+Costa, Ettore
+Craig, Kalani
+Dall'Aglio, Stefano
+Danescu, Elena
+Daza, Angel
+Düker, Bendix
+During, Marten
+Echavarria, Diego
+Ellis, Patrick
+Ferla, Luis
+Fickers, Andreas
+Futselaar, Ralf
+Galasso, Serena
+Gannon, Joshua
+Giovacchini, Julie
+Grandjean, Martin
+Guerard, Elisabeth
+Hall, Crystal
+Henriot, Christian
+Heřmánková, Petra
+Heyman, David
+Hinz, Alexandra
+Hitchcock, Tim
+Hoehne, Patrick
+Hoekstra, Rik
+Hoppe, Florian
+Horaniet Ibanez, Aida
+Huang Yu, Heidi
+Hutchinson, Daniel
+Idzik, Magdalena
+Jarlbrink, Johan
+JASCHIK, Johanna
+Judge, Joan
+Kansteiner, Wulf
+Karlsen, Patrick
+Kaše, Vojtěch
+Kaske, Elisabeth
+Kessler, Florian
+Kitzing, Ulrike
+Kleessen, Holger
+König, Mareike
+Koolen, Marijn
+Krebs, Stefan
+Kurzmeier, Michael
+Kusz, Wiktoria
+Lawrance, Janani
+Le Roux, Maëlle
+Lerma-Mayer, Adán
+Levine, Marilyn
+Malmstedt, Johan
+Maynard, Dilton
+McGillivray, Barbara
+McGrath, Spencer
+Metcalf, Alida
+Metcalf, Alida S.
+Milligan, Ian
+Milward, Gareth
+Mourlon-Druol, Emmanuel
+Muller, Caroline
+Nadobnik, Wojciech
+Nelson, Brent 
+Noordegraaf, Julia
+Norén, Fredrik
+Oberbichler, Sarah
+Ogden, Jessica
+One, Reviewer
+Pazik, Aneta
+Perez-Tisserant, Emmanuelle
+Pfanzelter, Eva
+Povroznik, Nadezhda
+Priani, Ernesto
+Priewe, Marc
+Regan, Amanda
+Ridge, Mia
+Rivière, Philippe 
+Robin-Hivert, Emilia
+Rodighiero, Dario
+Sarzynski, Konrad
+Schafer, Valérie
+Schöch, Christof
+Schönwetter, Charlott
+Shaev, Brian
+Sichko, Christopher
+Smyth, Hannah
+Snickars, Pelle
+Sobotkova, Adela
+Sporn, Simone
+Takats, Sean
+Tiernan, Sonja
+Toth, Gabor
+Travis, Charles
+Two, Reviewer
+Underwood, Ted
+Van de Maele, Jens
+van der Heijden, Tim
+Van Faassen, Marijke
+van Lange, Milan
+Veg, Sebastian
+Venken, Machteld
+Vierthaler, Paul
+Wassenberg, Birte
+Wevers, Melvin
+Wieczorek, Dawid
+Winters, Jane
+Wolf, Claude
+XU, Yongming
+Zaagsma, Gerben
+Żarnecka, Paulina
+Zmorek, Oliver
