@@ -38,22 +38,21 @@ After careful examination of several other journal's statement on ethical peer r
 
 ### Thanks to our 2023 reviewers
 
-|                            |                          |                         |
-|----------------------------|--------------------------|-------------------------|
-| Edward Ayers               | Maria Biryukov           | Elspeth Brown           |
-| Niels Brügger              | Estelle Bunout           | Cameron Campbell        |
-| Frédéric Clavert           | Simon Clematide           | Stefano Dall'Aglio      |
-| Elena Danescu              | Marten During             | Patrick Ellis           |
-| Luis Ferla                 | Andreas Fickers           | Serena Galasso          |
-| Julie Giovacchini          | Tim Hitchcock             | Johan Jarlbrink         |
-| Joan Judge                 | Mareike König             | Stefan Krebs            |
-| Anita Lucchesi              | Dilton Maynard            | Barbara McGillivray     |
-| Ian Milligan               | Caroline Muller           | Julia Noordegraaf       |
-| Fredrik Norén               | Jessica Ogden             | Emmanuelle Perez-Tisserant|
-| Eva Pfanzelter             | Nadezhda Povroznik        | Mia Ridge               |
-| Emilia Robin-Hivert         | Valérie Schafer           | Brian Shaev             |
-| Christopher Sichko          | Pelle Snickars            | Helle Strandgaard Jensen |
-| Sean Takats                | Sonja Tiernan             | Charles Travis          |
-| Birte Wassenberg           | Melvin Wevers             | Jane Winters            |
-| Gerben Zaagsma             |
-
+|                    |                    |                    |
+|--------------------|--------------------|--------------------|
+| Edward Ayers       | Maria Biryukov     | Elspeth Brown      |
+| Niels Brügger       | Estelle Bunout     | Cameron Campbell   |
+| Frédéric Clavert    | Simon Clematide    | Stefano Dall'Aglio |
+| Elena Danescu       | Marten During      | Patrick Ellis      |
+| Luis Ferla          | Andreas Fickers    | Serena Galasso     |
+| Julie Giovacchini   | Tim Hitchcock      | Johan Jarlbrink    |
+| Joan Judge          | Mareike König      | Stefan Krebs       |
+| Anita Lucchesi       | Dilton Maynard     | Barbara McGillivray|
+| Ian Milligan        | Caroline Muller    | Julia Noordegraaf  |
+| Fredrik Norén        | Jessica Ogden      | Emmanuelle Perez-Tisserant |
+| Eva Pfanzelter      | Nadezhda Povroznik | Mia Ridge          |
+| Emilia Robin-Hivert | Valérie Schafer    | Brian Shaev        |
+| Christopher Sichko  | Pelle Snickars     | Helle Strandgaard Jensen |
+| Sean Takats         | Sonja Tiernan      | Charles Travis     |
+| Birte Wassenberg     | Melvin Wevers      | Jane Winters       |
+| Gerben Zaagsma      |                    |                    |
