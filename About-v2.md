@@ -38,260 +38,132 @@ After careful examination of several other journal's statement on ethical peer r
 
 ### Thanks to our 2023 reviewers
 
-Adamczyk, Beata 
-
-Anjali, A. 
-
-Armand, Cécile 
-
-Aurich, Dagny 
-
-Autin, Louis 
-
-Ayers, Edward
-
-Barret, Benjamin
-
-Bergamini, Enrico
-
-Biryukov, Maria
-
-Blevins, Cameron
-
-Britt, Andrew
-
-Brown, Elspeth
-
-Brügger, Niels
-
-Buccalon, Bruno
-
-Bunout, Estelle
-
-Campbell, Cameron
-
-Casella, Laura
-
-Clavert, Frédéric
-
-Clematide, Simon
-
-Cooper, Sarah
-
-Costa, Ettore
-
-Craig, Kalani
-
-Dall'Aglio, Stefano
-
-Danescu, Elena
-
-Daza, Angel
-
-Düker, Bendix
-
-During, Marten
-
-Echavarria, Diego
-
-Ellis, Patrick
-
-Ferla, Luis
-
-Fickers, Andreas
-
-Futselaar, Ralf
-
-Galasso, Serena
-
-Gannon, Joshua
-
-Giovacchini, Julie
-
-Grandjean, Martin
-
-Guerard, Elisabeth
-
-Hall, Crystal
-
-Henriot, Christian
-
-Heřmánková, Petra
-
-Heyman, David
-
-Hinz, Alexandra
-
-Hitchcock, Tim
-
-Hoehne, Patrick
-
-Hoekstra, Rik
-
-Hoppe, Florian
-
-Horaniet Ibanez, Aida
-
-Huang Yu, Heidi
-
-Hutchinson, Daniel
-
-Idzik, Magdalena
-
-Jarlbrink, Johan
-
-JASCHIK, Johanna
-
-Judge, Joan
-
-Kansteiner, Wulf
-
-Karlsen, Patrick
-
-Kaše, Vojtěch
-
-Kaske, Elisabeth
-
-Kessler, Florian
-
-Kitzing, Ulrike
-
-Kleessen, Holger
-
-König, Mareike
-
-Koolen, Marijn
-
-Krebs, Stefan
-
-Kurzmeier, Michael
-
-Kusz, Wiktoria
-
-Lawrance, Janani
-
-Le Roux, Maëlle
-
-Lerma-Mayer, Adán
-
-Levine, Marilyn
-
-Malmstedt, Johan
-
-Maynard, Dilton
-
-McGillivray, Barbara
-
-McGrath, Spencer
-
-Metcalf, Alida
-
-Metcalf, Alida S.
-
-Milligan, Ian
-
-Milward, Gareth
-
-Mourlon-Druol, Emmanuel
-
-Muller, Caroline
-
-Nadobnik, Wojciech
-
-Nelson, Brent 
-
-Noordegraaf, Julia
-
-Norén, Fredrik
-
-Oberbichler, Sarah
-
-Ogden, Jessica
-
-One, Reviewer
-
-Pazik, Aneta
-
-Perez-Tisserant, Emmanuelle
-
-Pfanzelter, Eva
-
-Povroznik, Nadezhda
-
-Priani, Ernesto
-
-Priewe, Marc
-
-Regan, Amanda
-
-Ridge, Mia
-
-Rivière, Philippe 
-
-Robin-Hivert, Emilia
-
-Rodighiero, Dario
-
-Sarzynski, Konrad
-
-Schafer, Valérie
-
-Schöch, Christof
-
-Schönwetter, Charlott
-
-Shaev, Brian
-
-Sichko, Christopher
-
-Smyth, Hannah
-
-Snickars, Pelle
-
-Sobotkova, Adela
-
-Sporn, Simone
-
-Takats, Sean
-
-Tiernan, Sonja
-
-Toth, Gabor
-
-Travis, Charles
-
-Two, Reviewer
-
-Underwood, Ted
-
-Van de Maele, Jens
-
-van der Heijden, Tim
-
-Van Faassen, Marijke
-
-van Lange, Milan
-
-Veg, Sebastian
-
-Venken, Machteld
-
-Vierthaler, Paul
-
-Wassenberg, Birte
-
-Wevers, Melvin
-
-Wieczorek, Dawid
-
-Winters, Jane
-
-Wolf, Claude
-
-XU, Yongming
-
-Zaagsma, Gerben
-
-Żarnecka, Paulina
-
-Zmorek, Oliver
+Beata Adamczyk
+A. Anjali
+Cécile Armand
+Dagny Aurich
+Louis Autin
+Edward Ayers
+Benjamin Barret
+Enrico Bergamini
+Maria Biryukov
+Cameron Blevins
+Andrew Britt
+Elspeth Brown
+Niels Brügger
+Bruno Buccalon
+Estelle Bunout
+Cameron Campbell
+Laura Casella
+Frédéric Clavert
+Simon Clematide
+Sarah Cooper
+Ettore Costa
+Kalani Craig
+Stefano Dall'Aglio
+Elena Danescu
+Angel Daza
+Bendix Düker
+Marten During
+Diego Echavarria
+Patrick Ellis
+Luis Ferla
+Andreas Fickers
+Ralf Futselaar
+Serena Galasso
+Joshua Gannon
+Julie Giovacchini
+Martin Grandjean
+Elisabeth Guerard
+Crystal Hall
+Christian Henriot
+Petra Heřmánková
+David Heyman
+Alexandra Hinz
+Tim Hitchcock
+Patrick Hoehne
+Rik Hoekstra
+Florian Hoppe
+Aida Horaniet Ibanez
+Heidi Huang Yu
+Daniel Hutchinson
+Magdalena Idzik
+Johan Jarlbrink
+Johanna JASCHIK
+Joan Judge
+Wulf Kansteiner
+Patrick Karlsen
+Vojtěch Kaše
+Elisabeth Kaske
+Florian Kessler
+Ulrike Kitzing
+Holger Kleessen
+Mareike König
+Marijn Koolen
+Stefan Krebs
+Michael Kurzmeier
+Wiktoria Kusz
+Janani Lawrance
+Maëlle Le Roux
+Adán Lerma-Mayer
+Marilyn Levine
+Johan Malmstedt
+Dilton Maynard
+Barbara McGillivray
+Spencer McGrath
+Alida Metcalf
+Alida S. Metcalf
+Ian Milligan
+Gareth Milward
+Emmanuel Mourlon-Druol
+Caroline Muller
+Wojciech Nadobnik
+Brent Nelson
+Julia Noordegraaf
+Fredrik Norén
+Sarah Oberbichler
+Jessica Ogden
+Reviewer One
+Aneta Pazik
+Emmanuelle Perez-Tisserant
+Eva Pfanzelter
+Nadezhda Povroznik
+Ernesto Priani
+Marc Priewe
+Amanda Regan
+Mia Ridge
+Philippe Rivière
+Emilia Robin-Hivert
+Dario Rodighiero
+Konrad Sarzynski
+Valérie Schafer
+Christof Schöch
+Charlott Schönwetter
+Brian Shaev
+Christopher Sichko
+Hannah Smyth
+Pelle Snickars
+Adela Sobotkova
+Simone Sporn
+Sean Takats
+Sonja Tiernan
+Gabor Toth
+Charles Travis
+Reviewer Two
+Ted Underwood
+Jens Van de Maele
+Tim van der Heijden
+Marijke Van Faassen
+Milan van Lange
+Sebastian Veg
+Machteld Venken
+Paul Vierthaler
+Birte Wassenberg
+Melvin Wevers
+Dawid Wieczorek
+Jane Winters
+Claude Wolf
+Yongming XU
+Gerben Zaagsma
+Paulina Żarnecka
+Oliver Zmorek
