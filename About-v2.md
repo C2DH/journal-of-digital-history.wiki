@@ -38,7 +38,7 @@ After careful examination of several other journal's statement on ethical peer r
 
 ### Thanks to our 2023 reviewers
 
-Beata Adamczyk
+Beata Adamczyk <br>
 A. Anjali
 Cécile Armand
 Dagny Aurich
