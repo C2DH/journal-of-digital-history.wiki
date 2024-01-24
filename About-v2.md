@@ -38,6 +38,8 @@ After careful examination of several other journal's statement on ethical peer r
 
 ### Thanks to our 2023 reviewers
 
+|                            |                          |                         |
+|----------------------------|--------------------------|-------------------------|
 | Edward Ayers               | Maria Biryukov           | Elspeth Brown           |
 | Niels Brügger              | Estelle Bunout           | Cameron Campbell        |
 | Frédéric Clavert           | Simon Clematide           | Stefano Dall'Aglio      |
