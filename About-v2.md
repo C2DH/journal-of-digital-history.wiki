@@ -38,48 +38,20 @@ After careful examination of several other journal's statement on ethical peer r
 
 ### Thanks to our 2023 reviewers
 
-|               |               |               |
-|---------------|---------------|---------------|
-| Beata Adamczyk| A. Anjali     | Cécile Armand  |
-| Dagny Aurich  | Louis Autin   | Edward Ayers   |
-| Benjamin Barret| Enrico Bergamini| Maria Biryukov|
-| Cameron Blevins| Andrew Britt  | Elspeth Brown  |
-| Niels Brügger  | Bruno Buccalon| Estelle Bunout |
-| Cameron Campbell| Laura Casella | Frédéric Clavert |
-| Simon Clematide| Sarah Cooper  | Ettore Costa   |
-| Kalani Craig   | Stefano Dall'Aglio| Elena Danescu |
-| Angel Daza     | Bendix Düker  | Marten During  |
-| Diego Echavarria| Patrick Ellis | Luis Ferla      |
-| Andreas Fickers| Ralf Futselaar | Serena Galasso |
-| Joshua Gannon  | Julie Giovacchini| Martin Grandjean|
-| Elisabeth Guerard| Crystal Hall| Christian Henriot|
-| Petra Heřmánková| David Heyman  | Alexandra Hinz |
-| Tim Hitchcock  | Patrick Hoehne| Rik Hoekstra    |
-| Florian Hoppe  | Aida Horaniet Ibanez| Heidi Huang Yu|
-| Daniel Hutchinson| Magdalena Idzik| Johan Jarlbrink|
-| Johanna JASCHIK| Joan Judge     | Wulf Kansteiner |
-| Patrick Karlsen | Vojtěch Kaše  | Elisabeth Kaske |
-| Florian Kessler | Ulrike Kitzing| Holger Kleessen |
-| Mareike König  | Marijn Koolen  | Stefan Krebs    |
-| Michael Kurzmeier| Wiktoria Kusz | Janani Lawrance |
-| Maëlle Le Roux | Adán Lerma-Mayer| Marilyn Levine  |
-| Johan Malmstedt | Dilton Maynard | Barbara McGillivray|
-| Spencer McGrath | Alida Metcalf  | Alida S. Metcalf|
-| Ian Milligan   | Gareth Milward | Emmanuel Mourlon-Druol|
-| Caroline Muller | Wojciech Nadobnik| Brent Nelson   |
-| Julia Noordegraaf| Fredrik Norén | Sarah Oberbichler|
-| Jessica Ogden  | Reviewer One  | Aneta Pazik     |
-| Emmanuelle Perez-Tisserant| Eva Pfanzelter | Nadezhda Povroznik|
-| Ernesto Priani | Marc Priewe    | Amanda Regan    |
-| Mia Ridge      | Philippe Rivière| Emilia Robin-Hivert|
-| Dario Rodighiero| Konrad Sarzynski| Valérie Schafer |
-| Christof Schöch | Charlott Schönwetter| Brian Shaev  |
-| Christopher Sichko| Hannah Smyth | Pelle Snickars  |
-| Adela Sobotkova| Simone Sporn   | Sean Takats     |
-| Sonja Tiernan  | Gabor Toth     | Charles Travis  |
-| Reviewer Two   | Ted Underwood  | Jens Van de Maele|
-| Tim van der Heijden| Marijke Van Faassen| Milan van Lange|
-| Sebastian Veg   | Machteld Venken| Paul Vierthaler |
-| Birte Wassenberg| Melvin Wevers  | Dawid Wieczorek |
-| Jane Winters    | Claude Wolf    | Yongming XU     |
-| Gerben Zaagsma  | Paulina Żarnecka| Oliver Zmorek  |
+| Edward Ayers               | Maria Biryukov           | Elspeth Brown           |
+| Niels Brügger              | Estelle Bunout           | Cameron Campbell        |
+| Frédéric Clavert           | Simon Clematide           | Stefano Dall'Aglio      |
+| Elena Danescu              | Marten During             | Patrick Ellis           |
+| Luis Ferla                 | Andreas Fickers           | Serena Galasso          |
+| Julie Giovacchini          | Tim Hitchcock             | Johan Jarlbrink         |
+| Joan Judge                 | Mareike König             | Stefan Krebs            |
+| Anita Lucchesi              | Dilton Maynard            | Barbara McGillivray     |
+| Ian Milligan               | Caroline Muller           | Julia Noordegraaf       |
+| Fredrik Norén               | Jessica Ogden             | Emmanuelle Perez-Tisserant|
+| Eva Pfanzelter             | Nadezhda Povroznik        | Mia Ridge               |
+| Emilia Robin-Hivert         | Valérie Schafer           | Brian Shaev             |
+| Christopher Sichko          | Pelle Snickars            | Helle Strandgaard Jensen |
+| Sean Takats                | Sonja Tiernan             | Charles Travis          |
+| Birte Wassenberg           | Melvin Wevers             | Jane Winters            |
+| Gerben Zaagsma             |
+
