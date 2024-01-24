@@ -38,15 +38,18 @@ After careful examination of several other journal's statement on ethical peer r
 
 ### Thanks to our 2023 reviewers
 
-Cameron Campbell 
-Dilton Maynard
-
 Adamczyk, Beata 
+
 Anjali, A. 
+
 Armand, Cécile 
+
 Aurich, Dagny 
+
 Autin, Louis 
+
 Ayers, Edward
+
 Barret, Benjamin
 Bergamini, Enrico
 Biryukov, Maria
