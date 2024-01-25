@@ -22,17 +22,13 @@ _Bettina de Keijzer_ is a Senior Product Manager for Digital at De Gruyter. [Flo
 
 ## Peer Review Ethics Declaration
 
-[...]
+Starting January 2024, the *Journal of Digital History* follows a single-blind peer-review policy, meaning that reviewers know the name of author(s) of article they review, but that authors do not know their article's reviewers. This policy has been chosen after careful consideration and validation by the Journal's board, as it best fits the Journal's values and specificities. This policy might be changed in the coming years, as the question of the open peer review will be considered. In any cases, any changes will be publicly announced.
 
-Starting January 2024 [before], the *Journal of Digital History* follows a single-blind peer-review policy, meaning that reviewers know the name of author(s) of article they review, but that authors do not know their article's reviewers. This policy has been chosen after careful consideration and validation by the Journal's board, as it best fits the Journal's values and specificities. This policy might be changed in the coming years, as the question of the open peer review will be considered. In any cases, any changes will be publicly announced.
-
-[before]: Before 2024, the JDH followed a double-blind peer review process. One of the things that had us change our minds is the difficulty to find peer reviewers, the workload for our editors, that is quite high as the Journal -- using jupyter notebooks -- has already a very specific way to publish articles.
+Before 2024, the JDH followed a double-blind peer review process. One of the things that had us change our minds is the difficulty to find peer reviewers, the workload for our editors, that is quite high as the Journal -- using jupyter notebooks -- has already a very specific way to publish articles.
 
 Nevertheless the *Journal of Digital History*'s editorial team and board are conscious that a single-blind peer review process can lead to many biases, most often unconscious, linked for instance to gender or origins of authors. This document is hence aimed at peer reviewers, to promote ethical review practices. Our wish is to publish articles based on rigorous and ethically sound research.
 
 After careful examination of several other journal's statement on ethical peer review process, we have retained five points, inspired by [Cambridge University Press](https://www.cambridge.org/core/services/peer-review/ethics-in-peer-review), a texte that follows [COPE](https://publicationethics.org/peerreview) guidelines.
-
-[...]
 
 [Read more](/en/review-policy)
 
