@@ -89,7 +89,7 @@
     "title": "Embedded epistemic virtue in a multi-layered article",
     "description": "Workshop at the Sixth Conference on Digital Humanities and Digital History"
   }
-{
+ {
     "offsetTop": "120",
     "date": "2024-09-03",
     "title": "How to decide between a variety of Public History journals?",
