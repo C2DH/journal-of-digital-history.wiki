@@ -91,7 +91,7 @@
   }
 {
     "offsetTop": "120",
-    "date": "2024-09",
+    "date": "2024-09-03",
     "title": "How to decide between a variety of Public History journals?",
     "description": "A workshop with The Public Historian, Public History Weekly and the Journal of Digital History at the IFPH conference"
   }
