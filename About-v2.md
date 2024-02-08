@@ -33,7 +33,7 @@ After careful examination of several other journal's statement on ethical peer r
 [Read more](/en/review-policy)
 
 ## Thanks to our reviewers
-We are very thankful for the commitment of our reviewers for the Journal of Digital History. We hereby want to symbolically thank them for their work once again.
+We are very thankful for the commitment of our reviewers to the Journal of Digital History. We hereby want to symbolically thank them for their work once again.
 
 |                    |                    |                    |
 |--------------------|--------------------|--------------------|
