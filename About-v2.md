@@ -33,7 +33,7 @@ After careful examination of several other journal's statement on ethical peer r
 [Read more](/en/review-policy)
 
 ## Thanks to our reviewers
-In the running of an academic journal, reviewers are an essential but often invisible cog in the wheel. We would like to take this opportunity to thank our reviewers who, alongside the authors and our team, keep the Journal of Digital History running.
+In the running of an academic journal, reviewers are an essential but often invisible cog in the wheel. We would like to warmly thank our reviewers who, alongside the authors and our team, keep the _Journal of Digital History_ running.
 
 |                    |                    |                    |
 |--------------------|--------------------|--------------------|
