@@ -31,25 +31,3 @@ Nevertheless the *Journal of Digital History*'s editorial team and board are con
 After careful examination of several other journal's statement on ethical peer review process, we have retained five points, inspired by [Cambridge University Press](https://www.cambridge.org/core/services/peer-review/ethics-in-peer-review), a texte that follows [COPE](https://publicationethics.org/peerreview) guidelines.
 
 [Read more](/en/review-policy)
-
-## Thanks to our reviewers
-In the running of an academic journal, reviewers are an essential but often invisible cog in the wheel. We would like to warmly thank our reviewers who, alongside the authors and our team, keep the _Journal of Digital History_ running.
-
-|                    |                    |                    |
-|--------------------|--------------------|--------------------|
-| Edward Ayers       | Maria Biryukov     | Elspeth Brown      |
-| Niels Brügger       | Estelle Bunout     | Cameron Campbell   |
-| Frédéric Clavert    | Simon Clematide    | Stefano Dall'Aglio |
-| Elena Danescu       | Marten During      | Patrick Ellis      |
-| Luis Ferla          | Andreas Fickers    | Serena Galasso     |
-| Julie Giovacchini   | Tim Hitchcock      | Johan Jarlbrink    |
-| Joan Judge          | Mareike König      | Stefan Krebs       |
-| Anita Lucchesi       | Dilton Maynard     | Barbara McGillivray|
-| Ian Milligan        | Caroline Muller    | Julia Noordegraaf  |
-| Fredrik Norén        | Jessica Ogden      | Emmanuelle Perez-Tisserant |
-| Eva Pfanzelter      | Nadezhda Povroznik | Mia Ridge          |
-| Emilia Robin-Hivert | Valérie Schafer    | Brian Shaev        |
-| Christopher Sichko  | Pelle Snickars     | Helle Strandgaard Jensen |
-| Sean Takats         | Sonja Tiernan      | Charles Travis     |
-| Birte Wassenberg     | Melvin Wevers      | Jane Winters       |
-| Gerben Zaagsma      |                    |                    |
