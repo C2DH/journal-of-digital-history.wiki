@@ -1,4 +1,4 @@
-When we launched the _Journal of Digital History_, we opted for a double-blind peer review process. This enabled us to adopt a rigorous scientific approach from the outset.
+## When we launched the _Journal of Digital History_, we opted for a double-blind peer review process. This enabled us to adopt a rigorous scientific approach from the outset.
 
 Today, however, our double-blind peer review process is at a bottleneck. The _Journal of Digital History_ and its editorial and software specificities -- the narrative and hermeneutic layers being based on code notebooks -- demand intense curation and testing. The complex technical review process has been a challenge for our reviewers as well as for our authors.
 
