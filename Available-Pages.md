@@ -1,0 +1,1 @@
+[The Journal of Digital History switches to single‐blind peer review](https://github.com/C2DH/journal-of-digital-history/wiki/The-Journal-of-Digital-History-switches-to-single%E2%80%90blind-peer-review)
