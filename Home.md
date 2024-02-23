@@ -124,6 +124,10 @@ if (currentRelease.startDate < releaseNotified) {
   }
 ```
 
+
+## How to write "static" pages (e;g. like blogpost or announcements)
+All static pages are wiki pages. Let's say you drafted a nice announcement on the wiki, e.g. (this one)[https://github.com/C2DH/journal-of-digital-history/wiki/The-Journal-of-Digital-History-switches-to-single%E2%80%90blind-peer-review]. Copy its link from the browser address bar, then paste in the special wiki page.
+
 ## How to write the contents for the Guidelines page
 
 1. Create a new Jupyter Notebook file (in VS code it is much easier, because it is markdown + python). Add the content and instructions specific to the section of the guideline you want to cover. Include any necessary code snippets, explanations or examples.
