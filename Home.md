@@ -126,7 +126,34 @@ if (currentRelease.startDate < releaseNotified) {
 
 
 ## How to write "static" pages (e;g. like blogpost or announcements)
-All static pages are wiki pages. Let's say you drafted a nice announcement on the wiki, e.g. (this one)[https://github.com/C2DH/journal-of-digital-history/wiki/The-Journal-of-Digital-History-switches-to-single%E2%80%90blind-peer-review]. Copy its link from the browser address bar, then paste in the special wiki page.
+To create a static page, such as a blog post or announcement, on our website, you'll need to utilize github *wiki pages* feature. Begin by drafting your announcement on a wiki page. Ensure that your announcement starts with a second-level heading to maintain consistency with our page style:
+
+```md
+## This will be the first paragraph.
+Then the rest of the content
+```
+
+Once you've finalized your wiki page, copy the URL from the browser's address bar. Remember to avoid using "-" or any special character in the title of the page to ensure a proper address bar display!
+Then, navigate to the special wiki page titled [Available Pages](https://github.com/C2DH/journal-of-digital-history/wiki/Available-Pages) and paste the copied link there, **one link per line**, order doesn't matter. Then create a proper *markdown link* with a good-looking title. **Note that this title will be the final one!**:
+
+```md
+[My beautifully written Page title](https://github.com/C2DH/journal-of-digital-history/wiki/my-awesome-page)
+[Another beautifully written Page title](https://github.com/C2DH/journal-of-digital-history/wiki/another-great-page)
+```
+
+ This will make your announcement easily accessible to visitors. For an example of a well-drafted announcement, you can refer to [this one](https://github.com/C2DH/journal-of-digital-history/wiki/The-Journal-of-Digital-History-switches-to-single-blind-peer-review) and its line on [Available Pages](https://github.com/C2DH/journal-of-digital-history/wiki/Available-Pages):
+
+```md
+[The Journal of Digital History switches to single‐blind peer review](https://github.com/C2DH/journal-of-digital-history/wiki/The-Journal-of-Digital-History-switches-to-single-blind-peer-review)
+```
+
+### Note for the developers:
+Relevant code is in `/src/pages/Page` component. Should you run into issues, make sure that the env variables `process.env.REACT_APP_WIKI_AVAILABLE_PAGES` and `process.env.REACT_APP_WIKI_ROOT` are correctly written in the .env file. Current values:
+
+```bash
+REACT_APP_WIKI_ROOT=https://raw.githubusercontent.com/wiki/c2dh/journal-of-digital-history
+REACT_APP_WIKI_AVAILABLE_PAGES=https://raw.githubusercontent.com/wiki/c2dh/journal-of-digital-history/Available-Pages.md
+```
 
 ## How to write the contents for the Guidelines page
 
