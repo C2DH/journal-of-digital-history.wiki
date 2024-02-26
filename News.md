@@ -7,7 +7,7 @@
   "zap": true,
   "draft": true,
   "description": "Till today, our double-blind peer review process has been a bottleneck, posing challenges for both reviewers and authors. That's why we're switching to single-blind review.",
-"url":"/en/p/The-Journal-of-Digital-History-switches-to-single-blind-peer-review",
+"url":"/en/p/The-Journal-of-Digital-History-switches-to-single-blind-peer-review"
 },
 {
     "title": "Endurance v1 Release",
