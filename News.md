@@ -4,7 +4,7 @@
   "title": "The Journal of Digital History switches to single blind peer review",
   "date": "Feb 23, 2024",
   "zap": true,
-  "draft": true,
+  "draft": false,
   "description": "Till today, our double-blind peer review process has been a bottleneck, posing challenges for both reviewers and authors. That's why we're switching to single-blind review.",
   "url":"/en/p/The-Journal-of-Digital-History-switches-to-single-blind-peer-review",
 "label": "Read more"
@@ -39,30 +39,6 @@
     "url": "/en/guidelines",
     "label": "Explore now",
     "zap": true,
-    "draft": false
-  },
-  {
-    "title": "The second issue of the Journal of Digital History has been released!",
-    "description": "Varia",
-    "url": "/en/issue/jdh002",
-    "label": "Available here!",
-    "zap": true,
-    "draft": false
-  },
-  {
-    "title": "Next Workshop",
-    "description": "The JDH team will held a workshop at DH 2022!",
-    "url": "https://dh2022.adho.org/workshops-and-tutorials/wt-10",
-    "label": "Available here!",
-    "zap": true,
-    "draft": true
-  },
-  {
-    "title": "The first issue of the Journal of Digital History is available",
-    "description": "Scalable historiography: Storytelling, Hermeneutics, Data",
-    "url": "/en/issue/jdh001",
-    "label": "Available here!",
-    "zap": false,
     "draft": true
   },
   {
