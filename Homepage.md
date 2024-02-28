@@ -23,7 +23,7 @@ JDH allows you to elaborate a (multi-media) narrative layer that goes beyond the
 traditional scope of academic journals.
 
 ### Don't give up on rigour
-JDH is based on a double-blind peer review process.
+JDH is based on a single-blind peer review process.
 
 ---
 
