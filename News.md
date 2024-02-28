@@ -5,7 +5,7 @@
   "date": "Feb 23, 2024",
   "zap": true,
   "draft": false,
-  "description": "Till today, our double-blind peer review process has been a bottleneck, posing challenges for both reviewers and authors. That's why we're switching to single-blind review.",
+  "description": "Read our statement",
   "url":"/en/p/The-Journal-of-Digital-History-switches-to-single-blind-peer-review",
 "label": "Read more"
 },
