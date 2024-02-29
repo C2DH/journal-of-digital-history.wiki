@@ -1,7 +1,7 @@
 ```json
 [
 {
-  "title": "The Journal of Digital History switches to single blind peer review",
+  "title": "The Journal of Digital History switches to single-blind peer review",
   "date": "Feb 23, 2024",
   "zap": true,
   "draft": false,
