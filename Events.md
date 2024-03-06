@@ -90,6 +90,12 @@
     "description": "Workshop at the Sixth Conference on Digital Humanities and Digital History"
   },
  {
+    "offsetTop": "80",
+    "date": "2024-04-032",
+    "title": "Présentation du Journal of Digital History",
+    "description": "Groupe de travail Notebook (TGIR Huma-Num)"
+  },
+ {
     "offsetTop": "120",
     "date": "2024-09-03",
     "title": "How to decide between a variety of Public History journals?",
