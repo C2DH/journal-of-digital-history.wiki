@@ -91,7 +91,7 @@
   },
  {
     "offsetTop": "80",
-    "date": "2024-04-032",
+    "date": "2024-04-03",
     "title": "Présentation du Journal of Digital History",
     "description": "Groupe de travail Notebook (TGIR Huma-Num)"
   },
