@@ -6,23 +6,32 @@
     "vimeoUrl": "https://player.vimeo.com/video/889957261?h=3b167df7cf",
     "startDate": "2022-10-28T00:00:00.000Z",
     "chapterContents": {
-       "Guideline update": [
+       "Switch to single-blind peer review": [
+         "Read more about our switch from double to single-blind and about our Ethic's charter"
+       ],
+         "Display upcoming issues": [
+         "Now it's even more easy to stay tuned on upcoming new articles and issues"
+       ],
+         "Guideline update": [
          "Guideline update with a split between an overall overview, Styling and make up, Installation Guide for Windows and Mac"
        ],
-       "Article title over Table of Contents": [
-         "Showing the article title at the top of the Table of Contents when scrolling"
+       "Data table": [
+         "A new table for complex data with sort and filtering options"
        ],
        "Play with the article": [ 
-         "New button _Play with the article_ offering a jump to myBinder, Github and Dataverse" 
+         "Offering a jump to myBinder, Github and Dataverse" 
        ],
        "Become a reviewer": [ 
          "Become a reviewer for the Journal of Digital History" 
        ],
        "Github script for notebook check": [ 
-         "Github script for authors to test their notebook to count total cells and determine type of cell, check URLs and their validity, check mandatory or invalid tags, check citations and markdown"
+         "Count total cells and determine type of cell, check URLs and their validity, check mandatory or invalid tags, check citations and markdown"
        ],
-       "Dialog tag": [ 
-         "New tags for dialog and sound"
+       "Notebook tag for dialog": [ 
+         "New tag for showing dialog for a more comfortable reading experience"
+       ],
+        "Article title over Table of Contents": [
+         "A breadcrumb trail to visually indicate which article is been read"
        ]
 
     }
