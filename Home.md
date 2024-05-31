@@ -47,11 +47,27 @@ News on the [homepage](https://journalofdigitalhistory.org/en/) are items loaded
 Beware: as soon as the changes are committed to the wiki page, the journal website updates contents accordingly as Github doesn't provide wiki with * git branches*. Please check the JSON syntax of the whole block using one of the JSON linters available online, like e.g; [jsonlint](https://jsonlint.com/)
 
 ## How to update the *Guidelines* for the authors
-The contents of the page [Guidelines for authors](https://journalofdigitalhistory.org/en/guidelines) are loaded from a dedicated notebook, [AuthorGuideline.ipynb](https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/AuthorGuideline.ipynb) on the `jdh-notebook` repository.
-Beware: as soon as the changes are committed on the `master` branch, the journal website updates contents accordingly. If you want to work on the guidelines without immediately publishing it, create a branch in the repository, test the notebook using the "preview notebook" page on the Journal website and submit a pull request.
+The Guidelines structure has been updated by splitting them into sections. Each section is defined by an H2 heading in the main markdown file on the [Guidelines page in this wiki](https://github.com/C2DH/journal-of-digital-history/wiki/Guidelines). The paragraph below each H2 heading contains a list of links to the section content, pointing to their respective `.ipynb` files, usually stored in the [jdh-notebook](https://github.com/C2DH/jdh-notebook) repository.
+
+Note that the headings themselves are **not** used as titles of tabs on the Guidelines page (at least in the current version). Instead, we use the text of the links provided in the paragraph, i.e., the characters between the square brackets `[ ]`:
+
+```markdown
+## TLDR; Styleguide for the Notebooks
+[Introduction](https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/AuthorGuideline-introduction.ipynb)
+[Styling and make up](https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/AuthorGuideline-styling.ipynb)
+```
+On the website, you will see "Introduction" and "Styling and make up" as tabs.
+
+Refer to the [how to write the contents for the Guidelines page](https://github.com/C2DH/journal-of-digital-history/wiki/Guidelines#how-to-write-the-contents-for-the-guidelines-page) section in the wiki for detailed instructions on writing each `.ipynb` file.
+To preview changes in the .ipynb notebooks, use the "preview notebook" page on the Journal website with the URL of the `.ipynb` file on GitHub.
+
+### Note for editors - ONLY if you need to change the title of the Guidelines:
+> As soon as the changes are committed on the wiki page, the journal website updates contents accordingly. If you want to work on the *main guidelines wiki page* without immediately publishing it, you should rather create a new wiki page, e.g. Guidelines.V3 and update the `REACT_APP_WIKI_GUIDELINES` variable **on your local instance** of `journal-of-digital-history` to preview the result (see Note for the developers below). Only then you can create and submit a PR and ask the repo maintainer to review your changes.
 
 ### Note for the developers:
->We included the notebook url has been included in the [.env](https://github.com/C2DH/journal-of-digital-history/blob/develop/.env) file of the project as `REACT_APP_NOTEBOOK_GUIDELINES_URL` variable. If the file is renamed or moved place, just remember to update the env file.
+> The URL of the wiki page containing all sections of the Guidelines is included in the project's [.env](https://github.com/C2DH/journal-of-digital-history/blob/develop/.env) file as the `REACT_APP_WIKI_GUIDELINES` variable. Do not change this unless the file is renamed or moved. If it is, remember to update the .env file.
+
+
 
 ## How to update the template used by the authors?
 
