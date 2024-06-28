@@ -210,3 +210,26 @@ The label of the url, in our case "Quick introduction to the figures" will be di
 
 8. Finally, run the task from [action page](https://github.com/C2DH/jdh-notebook/actions/workflows/prepare-guideline-notebooks.yml)
 <img width="413" alt="Screenshot 2023-06-08 at 15 36 38" src="https://github.com/C2DH/journal-of-digital-history/assets/1181642/6c97b297-c3dc-4a79-a8bc-3e59cfe5945f">
+
+## How to publish a new issue / new article
+
+### At the issue level
+
+- Issue need to be define [here](https://journalofdigitalhistory.org/admin/jdhapi/issue/) and set to status **PUBLISHED**
+> [!NOTE]  
+> Following action required to redeploy the frontend
+- A social media cover needs to be generated and store [here](https://github.com/C2DH/journal-of-digital-history/tree/develop/public/img/issues/social-media)
+- Path in the [index.html](https://github.com/C2DH/journal-of-digital-history/blob/develop/public/index.html) needs to take into account this new issue for property og:image / twitter:image
+
+### At the article level
+
+- Article needs to be created [here](https://journalofdigitalhistory.org/admin/jdhapi/article/) attached to the related issue
+- For copyright assure the document has been signed and save to Atlas
+- Set the article to **PUBLISHED** 
+> [!WARNING]  
+> A social media cover is mandatory - need to be present in the GitHub 's repository
+- Generate the preload information  (in order to have the path of the social media cover image registered)
+- Generate the citation 
+- Generate the fingerprint
+- Add tag new 
+- Generate tag TOOLS/NARRATIVE
