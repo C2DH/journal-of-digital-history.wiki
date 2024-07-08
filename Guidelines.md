@@ -9,7 +9,5 @@ The journal makes use of **ipynb notebooks** to publish the articles. In additio
 
 
 ## Installing and make things works on different OS
-[Mac OS](https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/AuthorGuideline-mac.ipynb) 
 [Windows](https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/AuthorGuideline-windows.ipynb)
-
-## Understanding docker and make things work again
+[Mac OS](https://github.com/C2DH/jdh-notebook/blob/master/examples/Author_Guideline/AuthorGuideline-mac.ipynb)
