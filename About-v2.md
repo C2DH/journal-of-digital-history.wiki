@@ -1,4 +1,4 @@
-The Journal of Digital History (JDH) is a joint initiative of the Luxembourg Centre for Contemporary and Digital History (C²DH) at the University of Luxembourg and the De Gruyter publishing group.
+The Journal of Digital History (JDH - ISSN: 2747-5271) is a joint initiative of the Luxembourg Centre for Contemporary and Digital History (C²DH) at the University of Luxembourg and the De Gruyter publishing group.
 
 The journal serves as a forum for critical debate and discussion in the field of digital history by offering an innovative publication platform and promoting a new form of data-driven scholarship and of transmedia storytelling in the historical sciences. As an international peer-reviewed open access journal, the JDH sets new standards in history publishing based on a novel multi-layered approach. Based on code notebooks, articles include:
 
