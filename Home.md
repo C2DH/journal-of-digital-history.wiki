@@ -225,7 +225,7 @@ The label of the url, in our case "Quick introduction to the figures" will be di
 
 - Article needs to be created [here](https://journalofdigitalhistory.org/admin/jdhapi/article/) attached to the related issue
 - For copyright assure the document has been signed and save to Atlas
-- Set the article to **PUBLISHED** 
+- Set the article to **PUBLISHED** and fill the field **PUBLICATION DATE**
 > [!WARNING]  
 > A social media cover is mandatory - need to be present in the GitHub 's repository
 - Generate the preload information  (in order to have the path of the social media cover image registered)
