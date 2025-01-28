@@ -50,6 +50,9 @@ JDH is based on a single-blind peer review process.
 ### Elisabeth Guerard
 [Elisabeth Guerard](https://c2dh.uni.lu/people/elisabeth-guerard) is a Developer at the C²DH, University of Luxembourg.
 
+### Jo Guldi
+[Jo Guldi](https://www.joguldi.com/) is Full Professor of Quantitative Methods, Emory University.
+
 ### Torsten Hiltmann
 [Torsten Hiltmann](https://www.geschichte.hu-berlin.de/de/bereiche-und-lehrstuehle/digital-history/personen/torsten-hiltmann) is Professor of Digital History at the University of Humboldt in Berlin.
 
