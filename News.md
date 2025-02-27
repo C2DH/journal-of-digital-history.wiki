@@ -1,30 +1,22 @@
 ```json
 [
-{
-  "title": "The Journal of Digital History switches to single-blind peer review",
-  "date": "Feb 23, 2024",
-  "zap": true,
-  "draft": false,
-  "description": "Read our statement",
-  "url":"/en/p/The-Journal-of-Digital-History-switches-to-single-blind-peer-review",
-"label": "Read more"
-},
-{
+  {
+    "title": "The Journal of Digital History switches to single-blind peer review",
+    "date": "Feb 23, 2024",
+    "zap": true,
+    "draft": false,
+    "description": "Read our statement",
+    "url":"/en/p/The-Journal-of-Digital-History-switches-to-single-blind-peer-review",
+    "label": "Read more"
+   },
+   {
     "title": "Endurance v1 Release",
     "description": "Our latest release comes with a new Github script to check the notebook, options to play with the article and much more!",
     "url": "https://vimeo.com/c2dh/endurance",
     "label": "Watch video",
     "zap": true,
     "draft": false
-  },
-{
-    "title": "Become a reviewer for the Journal of Digital History!",
-    "description": "",
-    "url": "https://www.surveymonkey.com/r/CG35VJZ",
-    "label": "Become a reviewer",
-    "zap": true,
-    "draft": false
-  },
+   },
    {
     "title": "New CFP!",
     "description": "Call for papers for an open ended issue: “Teaching digital history”",
