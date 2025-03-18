@@ -1,10 +1,11 @@
 ```json
 [
   {
-    "title": "New CFP! AI & History",
+    "title": "New CFP!",
     "date": "March 18, 2025",
     "url":"/en/cfp/ai",
-    "description": "Read and submit",
+    "label":  "Read and submit",
+    "description": "Call for Papers: AI & History",
     "zap": true,
     "draft": false
    },
