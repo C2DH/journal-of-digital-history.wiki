@@ -1,12 +1,12 @@
 ```json
 [
   {
-    "title": "New CfP! AI & History",
+    "title": "New CFP! AI & History",
     "date": "March 18, 2025",
-    "url":"/en/cfp/ai"
+    "url":"/en/cfp/ai",
     "description": "Read and submit",
     "zap": true,
-    "draft": false,
+    "draft": false
    },
   {
     "title": "The Journal of Digital History switches to single-blind peer review",
