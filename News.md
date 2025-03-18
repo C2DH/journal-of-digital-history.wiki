@@ -4,7 +4,7 @@
     "title": "The Journal of Digital History switches to single-blind peer review",
     "date": "Feb 23, 2024",
     "zap": true,
-    "draft": false,
+    "draft": true,
     "description": "Read our statement",
     "url":"/en/p/The-Journal-of-Digital-History-switches-to-single-blind-peer-review",
     "label": "Read more"
