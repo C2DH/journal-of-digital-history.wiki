@@ -7,7 +7,7 @@
     "label":  "Read and submit",
     "description": "Call for Papers: AI & History",
     "zap": true,
-    "draft": false
+    "draft": true
    },
   {
     "title": "The Journal of Digital History switches to single-blind peer review",
