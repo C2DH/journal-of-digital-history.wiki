@@ -1,6 +1,14 @@
 ```json
 [
   {
+    "title": "New CfP! AI & History",
+    "date": "March 18, 2025",
+    "zap": true,
+    "draft": false,
+    "description": "Read and submit",
+    "url":"/en/cfp/ai",
+   },
+  {
     "title": "The Journal of Digital History switches to single-blind peer review",
     "date": "Feb 23, 2024",
     "zap": true,
@@ -14,11 +22,11 @@
     "description": "Our latest release comes with a new Github script to check the notebook, options to play with the article and much more!",
     "url": "https://vimeo.com/c2dh/endurance",
     "label": "Watch video",
-    "zap": true,
+    "zap": false,
     "draft": false
    },
    {
-    "title": "New CFP!",
+    "title": "Open issue CFP",
     "description": "Call for papers for an open ended issue: “Teaching digital history”",
     "url": "/en/cfp/teaching",
     "label": "Read and submit",
