@@ -2,6 +2,7 @@
 [
   {
     "title": "New CFP!",
+    "date": "March 18, 2025",
     "description": "Call for Papers: AI & History",
     "url":"/en/cfp/ai",
     "label": "Read and submit",
