@@ -2,12 +2,11 @@
 [
   {
     "title": "New CFP!",
-    "date": "March 18, 2025",
-    "url":"/en/cfp/ai",
-    "label":  "Read and submit",
     "description": "Call for Papers: AI & History",
+    "url":"/en/cfp/ai",
+    "label": "Read and submit",
     "zap": true,
-    "draft": true
+    "draft": false
    },
   {
     "title": "The Journal of Digital History switches to single-blind peer review",
