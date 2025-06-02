@@ -7,7 +7,7 @@
     "url":"/en/cfp/ai",
     "label": "Read and submit",
     "zap": true,
-    "draft": false
+    "draft": true
    },
   {
     "title": "The Journal of Digital History switches to single-blind peer review",
