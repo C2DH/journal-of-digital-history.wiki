@@ -7,7 +7,7 @@
     "url":"/en/articles?orderBy=dateDesc",
     "label": "View",
     "zap": true,
-    "draft": true
+    "draft": false
    },
   {
     "title": "The Journal of Digital History switches to single-blind peer review",
