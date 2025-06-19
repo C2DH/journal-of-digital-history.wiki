@@ -1,11 +1,11 @@
 ```json
 [
   {
-    "title": "New articles!",
+    "title": "Read our recently published articles!",
     "date": "June 19, 2025",
-    "description": "New articles published",
+    "description": "Explore our authors' latest contributions to digital history scholarship",
     "url":"/en/articles?orderBy=dateDesc",
-    "label": "Read them",
+    "label": "View",
     "zap": true,
     "draft": true
    },
