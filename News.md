@@ -19,9 +19,9 @@
     "label": "Read more"
    },
    {
-    "title": "Endurance v1 Release",
-    "description": "Our latest release comes with a new Github script to check the notebook, options to play with the article and much more!",
-    "url": "https://vimeo.com/c2dh/endurance",
+    "title": "Aquamarine v5",
+    "description": "Our latest release introduces our Tri-Layers design, interactive and editable code cells, AI-powered code explanations and a improved abstract submission!",
+    "url": "https://vimeo.com/1096281895/d00e4dade5?share=copy",
     "label": "Watch video",
     "zap": false,
     "draft": false
