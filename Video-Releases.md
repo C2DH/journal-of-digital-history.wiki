@@ -16,7 +16,7 @@
          "OExecute code cells individually or run them all at once — it's your call."
        ],
        "Explain code": [
-         "Let AI assist your understanding with the new "Explain code" button."
+         "Let AI assist your understanding with the new Explain code button."
        ],
        "Edit code": [ 
          "Tweak and rerun code right in the notebook to deepen your exploration." 
