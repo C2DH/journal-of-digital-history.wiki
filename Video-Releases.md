@@ -13,7 +13,7 @@
          "Navigate faster: the ToC now sits conveniently on the left in the new design."
        ],
          "Run code": [
-         "OExecute code cells individually or run them all at once — it's your call."
+         "Execute code cells individually or run them all at once — it's your call."
        ],
        "Explain code": [
          "Let AI assist your understanding with the new Explain code button."
