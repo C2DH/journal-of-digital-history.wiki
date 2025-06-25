@@ -4,7 +4,7 @@
      "release": "Aquamarine",
     "title": "What's new?",
     "vimeoUrl": "https://player.vimeo.com/video/1096281895?h=d00e4dade5",
-    "startDate": "2022-10-28T00:00:00.000Z",
+    "startDate": "2025-06-25T00:00:00.000Z",
     "chapterContents": {
        "Tri-Layers Design": [
          "See all key layers at a glance with our brand-new Tri-Layer design."
