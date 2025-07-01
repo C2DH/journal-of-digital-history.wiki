@@ -119,7 +119,7 @@
  {
     "offsetTop": "60",
     "date": "2025-07-02",
-    "title": "OASPA webinar \“Rethinking Innovative Scholarly Outputs\”",
+    "title": "OASPA webinar 'Rethinking Innovative Scholarly Outputs'",
     "description": "This webinar will explore the landscape of innovative open access publishing formats, especially those that go beyond traditional monographs."
   }
 ]}
