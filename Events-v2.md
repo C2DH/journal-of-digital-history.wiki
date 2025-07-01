@@ -110,5 +110,17 @@
     "title": "How to decide between a variety of Public History journals?",
     "description": "A workshop with The Public Historian, Public History Weekly and the Journal of Digital History at the IFPH conference"
   }
+ {
+    "offsetTop": "30",
+    "date": "2025-01-30",
+    "title": "Atelier Recherche et IA",
+    "description": "First session in a series of workshops organized as part of the Revue3.0 project on the relationship between research and artificial intelligence."
+  }
+ {
+    "offsetTop": "60",
+    "date": "2025-07-02",
+    "title": "OASPA webinar “Rethinking Innovative Scholarly Outputs”",
+    "description": "This webinar will explore the landscape of innovative open access publishing formats, especially those that go beyond traditional monographs."
+  }
 ]}
 ```
