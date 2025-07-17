@@ -14,7 +14,7 @@ Many historians or researchers working on the past may be a bit reluctant to pub
 
 ### What are multi-layered articles?
 
-The Journal of Digital History intends to promote data-driven scholarship and transmedia storytelling in the historical sciences. To that aim, the JDH adopted a novel multi-layered approach, inspired by [Robert Darnton’s 1999 article in the New York Review](https://www.nybooks.com/articles/1999/03/18/the-new-age-of-the-book/). Each article include:
+The Journal of Digital History intends to promote data-driven scholarship and transmedia storytelling in the historical sciences. To that aim, the JDH adopted a novel multi-layered approach, inspired by [Robert Darnton’s 1999 article in the New York Review](https://www.nybooks.com/articles/1999/03/18/the-new-age-of-the-book/). Each article includes:
 
 -   a narration layer involving transmedia storytelling - in this layer, authors expose the results of their research, using all narrative means the web offers;
     
@@ -46,7 +46,7 @@ The JDH’s writing environment is based on Jupyter Notebooks, that offers the p
 
 ### What is the JDH’s peer review policy?
 
-The JDH’s peer review policy is based on double blind peer review. Your article will be reviewed by one member of the JDH board and by an external reviewer, through De Gruyter’s peer reviewing platform. We aim at a fast, smooth and rigorous, though it is not always to be fast and rigorous, and rigour will never be sacrificed to rapidity.
+The JDH’s peer review policy is based on single blind peer review. Your article will normally be reviewed by one member of the JDH board and by an external reviewer, through De Gruyter’s peer reviewing platform. We aim at a fast, smooth and rigorous, though it is not always to be fast and rigorous, and rigour will never be sacrificed to rapidity.
 
 ## Open access / open data
 
@@ -62,7 +62,7 @@ Yes. The JDH encourages diamond open access. There are no author’s fee.
 
 ### What is the journal's social media strategy?
 
-Once your article is ready for publication, we will ask you to send us a summary of the main aspects of your article, in the form of a series of tweets. We will publish those ‘tweets’ on our social media accounts (Twitter and Facebook). 
+Once your article is ready for publication, we will ask you to send us a summary of the main aspects of your article, in the form of a series of short posts. We will publish those posts on our social media accounts (BlueSky and Facebook). 
 
 ## Readers
 
