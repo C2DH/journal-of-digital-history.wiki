@@ -1,6 +1,6 @@
 # Write (Digital) History.
 
-As an international, academic, peer-reviewed and open-access journal, the Journal of Digital History (JDH) will set new standards in history publishing based on the principle of multi-layered articles.
+As an international, academic, peer-reviewed and open-access journal, the Journal of Digital History (JDH) sets new standards in history publishing based on the principle of multi-layered articles.
 
 Our journal aims to become the central hub of critical debate and discussion in the 
 field of Digital History by offering an innovative publication platform, promoting a 
