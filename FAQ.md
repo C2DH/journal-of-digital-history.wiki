@@ -62,7 +62,7 @@ Yes. The JDH encourages diamond open access. There are no author’s fee.
 
 ### What is the journal's social media strategy?
 
-Once your article is ready for publication, we will ask you to send us a summary of the main aspects of your article, in the form of a series of short posts. We will publish those posts on our social media accounts (BlueSky and Facebook). 
+Once your article is ready for publication, we will ask you to send us a summary of the main aspects of your article, in the form of a series of short posts. We will publish those posts on our social media accounts ([Bluesky](https://bsky.app/profile/jdighist.bsky.social) and [Facebook](https://www.facebook.com/journalofdigitalhistory/)). 
 
 ## Readers
 
