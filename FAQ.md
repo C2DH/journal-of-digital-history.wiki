@@ -72,8 +72,7 @@ There are two types of tables of content (ToC): within the article on the right 
 The table of contents within the article page:
 - the size of the dots indicates the level of the heading
 - the color of the text indicates the layer (teal for hermeneutics, black for narrative layer)
-- figures are shown with a small image icon
-- the link icon indicates the latest navigation
+- figures, tables, sound are shown with a small respective icon
 
 The fingerprint (table of contents) on the article overview page:
 - the dotted circle indicates the total notebook
