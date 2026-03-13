@@ -40,7 +40,7 @@ For now, we do support R and python. Jupyter Notebooks can also easily support j
 
 ### How do I cite articles, books, etc?
 
-The JDH’s writing environment is based on Jupyter Notebooks, that offers the possibility to add extensions, including cite2c that connects notebooks to Zotero. Zotero is hence a part of our infrastructure that all authors will have to use when writing articles.
+The JDH’s writing environment is based on Jupyter Notebooks, that offers the possibility to add extensions, including [citation-manager](https://github.com/krassowski/jupyterlab-citation-manager) that connects notebooks to Zotero. Zotero is hence a part of our infrastructure that all authors will have to use when writing articles.
 
 ## Peer review
 
