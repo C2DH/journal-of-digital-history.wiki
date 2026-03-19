@@ -19,10 +19,10 @@
     "label": "Read more"
    },
    {
-    "title": "Aquamarine v5",
-    "description": "Our latest release introduces our Tri-Layers design, interactive and editable code cells, AI-powered code explanations and a improved abstract submission!",
-    "url": "https://vimeo.com/1096281895/d00e4dade5?share=copy",
-    "label": "Watch video",
+    "title": "Citrine v6",
+    "description": "Our latest release strengthens privacy protections and gives readers greater control over cookies and embedded content",
+    "url": "en/release-notes",
+    "label": "See release notes",
     "zap": false,
     "draft": false
    },
