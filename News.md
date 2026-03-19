@@ -22,7 +22,7 @@
     "title": "Citrine v6",
     "description": "Our latest release strengthens privacy protections and gives readers greater control over cookies and embedded content",
     "url": "en/release-notes",
-    "label": "See release notes",
+    "label": "See more",
     "zap": false,
     "draft": false
    },
