@@ -23,7 +23,7 @@
     "description": "Our latest release strengthens privacy protections and gives readers greater control over cookies and embedded content",
     "url": "[en/release-notes](https://vimeo.com/1175438661/9fc9a8ce04?share=copy&fl=sv&fe=ci)",
     "label": "Watch video",
-    "zap": false,
+    "zap": true,
     "draft": false
    },
    {
