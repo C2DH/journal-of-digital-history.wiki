@@ -8,6 +8,9 @@
     "chapterContents": {
        "Updated cookie consent banner": [
          "Clearer GDPR-compliant controls for third-party cookies with embedded media loading only after user consent." 
+       ],
+        "Improved privacy protections": [
+         "a new human verification system (ALTCHA) replaces Google reCAPTCHA in the submission form." 
        ]
     }
   }
