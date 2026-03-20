@@ -24,7 +24,7 @@
     "url": "en/release-notes",
     "label": "See more",
     "zap": false,
-    "draft": false
+    "draft": true
    },
    {
     "title": "Open issue CFP",
