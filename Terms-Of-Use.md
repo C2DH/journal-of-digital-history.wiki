@@ -30,9 +30,9 @@ Raw analytics data is retained for a maximum period of 24 months for audience me
 
 You have the right to object to this anonymous audience measurement at any time. You can disable anonymous audience measurement by selecting the option below.
 
-<matomo-optout > Disable anonymous audience measurement
+<matomo-optout >
 
-For more information about how Matomo processes personal data, please consult [Matomo’s Privacy Policy](https://matomo.org/privacy-policy/).For more information about how Matomo processes personal data, please consult [Matomo’s Privacy Policy](https://matomo.org/privacy-policy/).
+For more information about how Matomo processes personal data, please consult [Matomo’s Privacy Policy](https://matomo.org/privacy-policy/).
 
 This website may also embed content from external services (Vimeo, Sketchfab, ObservableHQ, Internet Archive, HNDM, Kaltura, Memo Rekall, Pure3D, and resolver services). Each service operates under its own privacy policy.
 
