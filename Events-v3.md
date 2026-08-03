@@ -114,11 +114,10 @@
       }
     ],
     "conferences": [
-       {
+      {
         "date": "2025-12-09",
-        "title": "<a href='https://2025.computational-humanities-research.org/workshops/#workshop-1' target='_blank'>CHR 2025 - 
-Computational Notebooks for Digital Humanities</a>"
-      },
+        "title": "<a href='https://2025.computational-humanities-research.org/workshops/#workshop-1' target='_blank'>CHR 2025 - Computational Notebooks for Digital Humanities</a>"
+      }
     ],
     "releases": [
       {
@@ -160,5 +159,4 @@ Computational Notebooks for Digital Humanities</a>"
     ]
   }
 }
-
 ```
