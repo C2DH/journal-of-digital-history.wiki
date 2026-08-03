@@ -142,7 +142,7 @@
         "title": "<a href='https://www.uni.lu/c2dh-en/events/the-avatars-of-colonial-discourse/' target='_blank'>The Avatars of Colonial Discourse : Computational Approaches to Colonial Media History</a>"
       },
       {
-        "date": "2026-06-15",
+        "date": "2026-10-27",
         "title": "<a href='https://ua2026-resin.sciencesconf.org/?lang=fr' target='_blank'>Université d'automne RésIn : Faire de la recherche autrement</a>"
       }
     ],
