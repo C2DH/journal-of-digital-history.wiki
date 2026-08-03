@@ -138,7 +138,7 @@
         "title": "AI through History, History through AI"
       },
       {
-        "date": "2026-10-16",
+        "date": "2026-10-15",
         "title": "<a href='https://www.uni.lu/c2dh-en/events/the-avatars-of-colonial-discourse/' target='_blank'>The Avatars of Colonial Discourse : Computational Approaches to Colonial Media History</a>"
       },
       {
