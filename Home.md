@@ -82,15 +82,27 @@ Contents are served via this wiki, resp. [About](https://github.com/C2DH/journal
 
 ## How To update the __events__ in the milestone section of the homepage?
 
-The list of events is in the JSON field of the [Event](https://github.com/C2DH/journal-of-digital-history/wiki/Events) wiki page: 
+The list of events is in the JSON field of the [Event](https://github.com/C2DH/journal-of-digital-history/wiki/Events-v3) wiki page: 
 <table><tr><td>
-<img width="100%" alt="Screenshot 2022-03-22 at 11 34 11" src="https://user-images.githubusercontent.com/1181642/159462811-0d89e029-239e-4252-902d-af2657166e2d.png"></td>
-<td><img width="100%" alt="Screenshot 2022-03-22 at 11 36 06" src="https://user-images.githubusercontent.com/1181642/159463102-234346b0-cb53-4b61-ac26-5cd0daf4b16e.png">
+<img width="100%" alt="Screenshot 2026-09-15 at 13 48 12" src="https://github.com/user-attachments/assets/6af06765-eb77-49e6-ac8c-346ee67b49c4" />
+</td>
+<td><img width="100%" alt="Screenshot 2026-09-15 at 13 45 46" src="https://github.com/user-attachments/assets/a9d70bad-710f-444e-8625-8fb1f9217ca3" />
 </div></td></tr></table>
 
-Pay attention to the `scrollTop` property: this is the `offset` in px from the horizontal line. It changes its behaviour whether the `top` property is present, becoming the negative offset in px from the horizontal line.
+You never need to fill the `articles` property for each year. It will be automatically filled from the back-end api ;) 
+You just have to fill for `callForPapers`, `conferences` and `releases`. For each event, you create an object on this format : 
 
-The `title` property contains **html** code, so it is possible to add link using the `<a href=""></a>` tag.
+```
+     {
+        "date": "2026-06-15",
+        "title": "AI through History, History through AI"
+      },
+
+```
+
+Each time you need to have a `date` and a `title`.
+
+The most important stuff is to have the entire file well-formated to JSON. The best is to modify the file in a code editor (Atom, VS Code, etc...). In VScode, to format the document in JSON, you can create a temporary file named `temp.json`, copy/paste the content of the page to do the modification, and use the shortcut : `ctrl`+`shift`+`P` and look for `Format Document (forced)`. Once you found it, execute it to format the JSON document.
 
 https://docs.google.com/spreadsheets/d/1KDNVROeocQy2hwqsD_5aoc9imGbC5ytIKGKBIkNq1co/edit#gid=0
 
