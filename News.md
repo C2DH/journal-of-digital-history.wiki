@@ -1,6 +1,14 @@
 ```json
 [
-  {
+    {
+    "title": "Call for Papers!",
+    "description": "Investigating the Use of Digital Methods in Diplomatic and International History",
+    "url": "/en/cfp/international-history",
+    "label": "Read the CfP",
+    "zap": true,
+    "draft": false
+  },
+ {
     "title": "Read our recently published articles!",
     "date": "June 19, 2025",
     "description": "Explore our authors' latest contributions to digital history scholarship",
@@ -48,14 +56,6 @@
     "url": "/en/fingerprint-explained",
     "label": "Available here!",
     "zap": false,
-    "draft": false
-  },
-  {
-    "title": "Call for Papers!",
-    "description": "Investigating the Use of Digital Methods in Diplomatic and International History",
-    "url": "/en/cfp/international-history",
-    "label": "Read the CfP",
-    "zap": true,
     "draft": false
   }
 ]
