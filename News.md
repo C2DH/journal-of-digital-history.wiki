@@ -49,7 +49,7 @@
     "label": "Available here!",
     "zap": false,
     "draft": false
-  }
+  },
   {
     "title": "Call for Papers!",
     "description": "Investigating the Use of Digital Methods in Diplomatic and International History",
