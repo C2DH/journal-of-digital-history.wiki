@@ -57,6 +57,6 @@
     "label": "Read the CfP",
     "zap": true,
     "draft": false
-  },
+  }
 ]
 ```
