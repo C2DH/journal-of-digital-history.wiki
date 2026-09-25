@@ -50,5 +50,13 @@
     "zap": false,
     "draft": false
   }
+  {
+    "title": "Call for Papers!",
+    "description": "Investigating the Use of Digital Methods in Diplomatic and International History",
+    "url": "/en/cfp/international-history",
+    "label": "Read the CfP",
+    "zap": true,
+    "draft": false
+  },
 ]
 ```
